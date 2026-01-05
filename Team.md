@@ -1,0 +1,62 @@
+Statistics and information from a team. Can be initialized by specifying `team`, and `season`, and the associated page will be loaded automatically. Can also be initialized with a previously loaded team page. If neither of these sets of parameters are given, an exception is raised.
+
+## Parameters
+
+* `team`: `str`, default `""`
+
+    The team's abbreviation. Era adjustment is not used, and aliases are not accepted. [Read more about team abbreviation handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling).
+
+* `season`: `str`, default `""`
+
+    The year in which the team played in YYYY format (e.g. `"2022"`).
+
+* `page`: `curl_cffi.requests.Response`, default `curl_cffi.requests.Response()`
+
+    A previously loaded team page.
+
+* `add_no_hitters`: `bool` or `None`, default `None`
+
+    Whether to populate the no-hitter columns in the `Team.pitching` DataFrame, which are empty by default (may require an additional request). If no value is passed, the value of `options.add_no_hitters` is used.
+
+## Attributes
+
+* `id`: `str`
+
+    The unique identifier for the team made up of its abbreviation and season (e.g. `"SEA2017"`).
+
+* `name`: `str`
+
+    The team's name (e.g. `"2017 Seattle Mariners"`).
+
+* `info`: `pandas.DataFrame`
+
+    Contains information about the team, its results, and its personnel.
+
+* `batting`: `pandas.DataFrame`
+
+    Contains the team's batting and baserunning stats from the two batting tables.
+
+* `pitching`: `pandas.DataFrame`
+
+    Contains the team's pitching stats from the two pitching tables.
+
+* `fielding`: `pandas.DataFrame`
+
+    Contains the team's fielding stats from the standard fielding table.
+
+* `players`: `list[str]`
+
+    A list of the players who played for the team. Can be an input to `get_players`.
+
+## Example
+
+Load a team:
+
+```
+>>> br.Team("SDP", "2022").name
+'2022 San Diego Padres'
+```
+
+## Methods
+
+* [`Team.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Team.add_no_hitters)
