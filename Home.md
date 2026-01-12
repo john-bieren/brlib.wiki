@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> brlib is in beta, breaking changes are possible until the release of version 1.
-
 ## Directory
 
 ### Data Classes
@@ -61,8 +58,3 @@ Aggregate data from multiple data class objects into a single object.
 ### Other
 
 * [Team Abbreviation Handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling)
-
-## Notes
-
-* Between major versions, new DataFrame columns may be added between existing ones, so locating columns by index is risky.
-* Unless otherwise noted, string arguments are case insensitive.
