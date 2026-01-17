@@ -13,7 +13,7 @@ None.
 ```
 >>> g1 = br.Game("SEA", "20180401", "0")
 >>> g2 = br.Game("TBA", "20050828", "0")
->>> gs = br.Games([g1, g2])
+>>> gs = br.GameSet([g1, g2])
 >>> gs.info["Venue"]
 0       Safeco Field
 1    Tropicana Field

@@ -1,4 +1,4 @@
-Aggregation of multiple `Game` objects.
+The aggregated contents of multiple `Game` objects.
 
 ## Parameters
 
@@ -51,20 +51,20 @@ Aggregate a list of `Game` objects:
 ```
 >>> g1 = br.Game("SEA", "20180930", "0")                                          
 >>> g2 = br.Game("SEA", "20190929", "0")
->>> br.Games([g1, g2])                
-Games(Game('SEA', '20180930', '0'), Game('SEA', '20190929', '0'))
+>>> br.GameSet([g1, g2])                
+GameSet(Game('SEA', '20180930', '0'), Game('SEA', '20190929', '0'))
 ```
 
 Directly pass `get_games` results:
 
 ```
 >>> gl = br.get_games([("SEA", "20180930", "0"), ("SEA", "20190929", "0")])              
->>> br.Games(gl)
-Games(Game('SEA', '20180930', '0'), Game('SEA', '20190929', '0'))
+>>> br.GameSet(gl)
+GameSet(Game('SEA', '20180930', '0'), Game('SEA', '20190929', '0'))
 ```
 
 ## Methods
 
-* [`Games.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Games.add_no_hitters)
-* [`Games.update_team_names`](https://github.com/john-bieren/brlib/wiki/Games.update_team_names)
-* [`Games.update_venue_names`](https://github.com/john-bieren/brlib/wiki/Games.update_venue_names)
+* [`GameSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/GameSet.add_no_hitters)
+* [`GameSet.update_team_names`](https://github.com/john-bieren/brlib/wiki/GameSet.update_team_names)
+* [`GameSet.update_venue_names`](https://github.com/john-bieren/brlib/wiki/GameSet.update_venue_names)

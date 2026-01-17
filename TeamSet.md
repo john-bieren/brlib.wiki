@@ -1,4 +1,4 @@
-Aggregation of multiple `Team` objects.
+The aggregated contents of multiple `Team` objects.
 
 ## Parameters
 
@@ -39,18 +39,18 @@ Aggregate a list of `Team` objects:
 ```
 >>> t1 = br.Team("SEP", "1969")
 >>> t2 = br.Team("MLA", "1901")
->>> br.Teams([t1, t2])
-Teams(Team('SEP', '1969'), Team('MLA', '1901'))
+>>> br.TeamSet([t1, t2])
+TeamSet(Team('SEP', '1969'), Team('MLA', '1901'))
 ```
 
 Directly pass `get_teams` results:
 
 ```
 >>> tl = br.get_teams([("SEP", "1969"), ("MLA", "1901")])
->>> br.Teams(tl)
-Teams(Team('SEP', '1969'), Team('MLA', '1901'))
+>>> br.TeamSet(tl)
+TeamSet(Team('SEP', '1969'), Team('MLA', '1901'))
 ```
 
 ## Methods
 
-* [`Teams.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Teams.add_no_hitters)
+* [`TeamSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/TeamSet.add_no_hitters)

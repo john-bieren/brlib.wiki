@@ -31,19 +31,19 @@ Find inputs to the `get` functions based on search parameters.
 * [`find_teams`](https://github.com/john-bieren/brlib/wiki/find_teams)
 * In most cases, the best way to find players of interest is to use the `players` attribute of a `Game` or `Team`. The `all_major_leaguers` function can also be used, but you must handle filtering of the results and conversion into a valid `get_players` input.
 
-### Aggregated Classes
+### `Set` Classes
 
-Aggregate data from multiple data class objects into a single object.
+Aggregate the contents of multiple data class objects into a single object for easy analysis of larger samples.
 
-* [`Games`](https://github.com/john-bieren/brlib/wiki/Games)
-    * [`Games.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Games.add_no_hitters)
-    * [`Games.update_team_names`](https://github.com/john-bieren/brlib/wiki/Games.update_team_names)
-    * [`Games.update_venue_names`](https://github.com/john-bieren/brlib/wiki/Games.update_venue_names)
-* [`Players`](https://github.com/john-bieren/brlib/wiki/Players)
-    * [`Players.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Players.add_no_hitters)
-    * [`Players.update_team_names`](https://github.com/john-bieren/brlib/wiki/Players.update_team_names)
-* [`Teams`](https://github.com/john-bieren/brlib/wiki/Teams)
-    * [`Teams.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Teams.add_no_hitters)
+* [`GameSet`](https://github.com/john-bieren/brlib/wiki/GameSet)
+    * [`GameSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/GameSet.add_no_hitters)
+    * [`GameSet.update_team_names`](https://github.com/john-bieren/brlib/wiki/GameSet.update_team_names)
+    * [`GameSet.update_venue_names`](https://github.com/john-bieren/brlib/wiki/GameSet.update_venue_names)
+* [`PlayerSet`](https://github.com/john-bieren/brlib/wiki/PlayerSet)
+    * [`PlayerSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/PlayerSet.add_no_hitters)
+    * [`PlayerSet.update_team_names`](https://github.com/john-bieren/brlib/wiki/PlayerSet.update_team_names)
+* [`TeamSet`](https://github.com/john-bieren/brlib/wiki/TeamSet)
+    * [`TeamSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/TeamSet.add_no_hitters)
 
 ### Other Functions
 

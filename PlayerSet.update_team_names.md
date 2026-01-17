@@ -1,4 +1,4 @@
-Standardizes team names in `Players.info["Draft Team"]` such that teams are identified by one name, excluding relocations.
+Standardizes team names in `PlayerSet.info["Draft Team"]` such that teams are identified by one name, excluding relocations.
 
 ## Parameters
 
@@ -12,7 +12,7 @@ None.
 
 ```
 >>> pl = br.get_players(["longoev01", "shielja02", "uptonbj01"])
->>> ps = br.Players(pl)
+>>> ps = br.PlayerSet(pl)
 >>> ps.info["Draft Team"]
 0    Tampa Bay Devil Rays
 1    Tampa Bay Devil Rays

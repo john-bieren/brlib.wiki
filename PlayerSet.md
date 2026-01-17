@@ -1,4 +1,4 @@
-Aggregation of multiple `Player` objects.
+The aggregated contents of multiple `Player` objects.
 
 ## Parameters
 
@@ -39,19 +39,19 @@ Aggregate a list of `Player` objects:
 ```
 >>> p1 = br.Player("lewisky01")
 >>> p2 = br.Player("sanchsi01")
->>> br.Players([p1, p2])
-Players(Player(lewisky01), Player(sanchsi01))
+>>> br.PlayerSet([p1, p2])
+PlayerSet(Player(lewisky01), Player(sanchsi01))
 ```
 
 Directly pass `get_players` results:
 
 ```
 >>> pl = br.get_players(["lewisky01", "sanchsi01"])
->>> br.Players(pl)      
-Players(Player(lewisky01), Player(sanchsi01))
+>>> br.PlayerSet(pl)      
+PlayerSet(Player(lewisky01), Player(sanchsi01))
 ```
 
 ## Methods
 
-* [`Players.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Players.add_no_hitters)
-* [`Players.update_team_names`](https://github.com/john-bieren/brlib/wiki/Players.update_team_names)
+* [`PlayerSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/PlayerSet.add_no_hitters)
+* [`PlayerSet.update_team_names`](https://github.com/john-bieren/brlib/wiki/PlayerSet.update_team_names)

@@ -1,4 +1,4 @@
-Populates the no-hitter columns in the `Games.pitching` DataFrame, which are empty by default (may require an additional request). You can change this behavior with [`options.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/options).
+Populates the no-hitter columns in the `GameSet.pitching` DataFrame, which are empty by default (may require an additional request). You can change this behavior with [`options.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/options).
 
 ## Parameters
 
@@ -13,7 +13,7 @@ None.
 ```
 >>> g1 = br.Game("SEA", "20120815", "0")
 >>> g2 = br.Game("SEA", "20120608", "0")
->>> gs = br.Games([g1, g2])
+>>> gs = br.GameSet([g1, g2])
 >>> gs.pitching[["Player", "Team", "NH", "PG", "CNH"]]
                Player                 Team  NH  PG  CNH
 0   Jeremy Hellickson       Tampa Bay Rays NaN NaN  NaN

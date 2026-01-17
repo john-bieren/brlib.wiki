@@ -1,4 +1,4 @@
-Populates the no-hitter columns in the `Player.pitching` DataFrame, which are empty by default (may require an additional request). You can change this behavior with [`options.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/options).
+Populates the no-hitter columns in the `PlayerSet.pitching` DataFrame, which are empty by default (may require an additional request). You can change this behavior with [`options.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/options).
 
 ## Parameters
 
@@ -13,7 +13,7 @@ None.
 ```
 >>> p1 = br.Player("coleta01")
 >>> p2 = br.Player("penafe01")
->>> ps = br.Players([p1, p2])
+>>> ps = br.PlayerSet([p1, p2])
 >>> mask = ps.pitching["Season"].str.len() == 4
 >>> ps.pitching.loc[mask, ["Player", "Season", "NH", "PG", "CNH"]]
          Player Season  NH  PG  CNH
