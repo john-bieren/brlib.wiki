@@ -11,27 +11,27 @@ The aggregated contents of multiple `Player` objects.
 * `info`: `pandas.DataFrame`
 
     Contains biographical information about the players.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.info-and-PlayerSet.info)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerinfo-and-playersetinfo)
 
 * `bling`: `pandas.DataFrame`
 
     Contains the players' career accolades as displayed by the banners in the upper right-hand corner of their pages.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.bling-and-PlayerSet.bling)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerbling-and-playersetbling)
 
 * `batting`: `pandas.DataFrame`
 
     Contains the players' batting and baserunning stats.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.batting-and-PlayerSet.batting)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerbatting-and-playersetbatting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains the players' pitching stats.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.pitching-and-PlayerSet.pitching)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerpitching-and-playersetpitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains the players' fielding stats.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.fielding-and-PlayerSet.fielding)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerfielding-and-playersetfielding)
 
 * `teams`: `list[tuple[str, str]]`
 

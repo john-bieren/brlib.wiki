@@ -11,27 +11,27 @@ The aggregated contents of multiple `Team` objects.
 * `info`: `pandas.DataFrame`
 
     Contains information about the teams, their results, and their personnel.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.info-and-TeamSet.info)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teaminfo-and-teamsetinfo)
 
 * `batting`: `pandas.DataFrame`
 
     Contains the teams' batting and baserunning stats.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.batting-and-TeamSet.batting)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teambatting-and-teamsetbatting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains the teams' pitching stats.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.pitching-and-TeamSet.pitching)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teampitching-and-teamsetpitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains the teams' fielding stats.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.fielding-and-TeamSet.fielding)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teamfielding-and-teamsetfielding)
 
 * `records`: `pandas.DataFrame`
 
     Contains the teams' regular season records by franchise.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#GameSet.records-and-TeamSet.records)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gamesetrecords-and-teamsetrecords)
 
 * `players`: `list[str]`
 

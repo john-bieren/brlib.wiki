@@ -11,37 +11,37 @@ The aggregated contents of multiple `Game` objects.
 * `info`: `pandas.DataFrame`
 
     Contains information about the games and their circumstances.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.info-and-GameSet.info)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gameinfo-and-gamesetinfo)
 
 * `batting`: `pandas.DataFrame`
 
     Contains batting and baserunning stats from the batting tables and the information beneath them.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.batting-and-GameSet.batting)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gamebatting-and-gamesetbatting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains pitching stats from the pitching tables and the information beneath them.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.pitching-and-GameSet.pitching)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gamepitching-and-gamesetpitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains fielding stats from the batting tables and the information beneath them.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.fielding-and-GameSet.fielding)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gamefielding-and-gamesetfielding)
 
 * `team_info`: `pandas.DataFrame`
 
     Contains information about the teams involved in the games.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.team_info-and-GameSet.team_info)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gameteam_info-and-gamesetteam_info)
 
 * `ump_info`: `pandas.DataFrame`
 
     Contains the names and positions of the games' umpires.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.ump_info-and-GameSet.ump_info)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gameump_info-and-gamesetump_info)
 
 * `records`: `pandas.DataFrame`
 
     Contains team records in the games by franchise.
-    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#GameSet.records-and-TeamSet.records)
+    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gamesetrecords-and-teamsetrecords)
 
 * `players`: `list[str]`
 
