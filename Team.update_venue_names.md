@@ -1,0 +1,22 @@
+Standardizes venue name such that venues are identified by one name.
+
+## Parameters
+
+None
+
+## Returns
+
+`None`
+
+## Example
+
+```
+>>> t = br.Team("OAK", "2021")
+>>> t.info["Venue"]
+0    RingCentral Coliseum
+Name: Venue, dtype: object
+>>> t.update_venue_names()
+>>> t.info["Venue"]
+0    Oakland-Alameda County Coliseum
+Name: Venue, dtype: object
+```

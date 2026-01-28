@@ -7,12 +7,14 @@ Collections of statistics and information about their subject.
 * [`Game`](https://github.com/john-bieren/brlib/wiki/Game)
     * [`Game.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Game.add_no_hitters)
     * [`Game.update_team_names`](https://github.com/john-bieren/brlib/wiki/Game.update_team_names)
-    * [`Game.update_venue_name`](https://github.com/john-bieren/brlib/wiki/Game.update_venue_name)
+    * [`Game.update_venue_names`](https://github.com/john-bieren/brlib/wiki/Game.update_venue_names)
 * [`Player`](https://github.com/john-bieren/brlib/wiki/Player)
     * [`Player.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Player.add_no_hitters)
-    * [`Player.update_team_name`](https://github.com/john-bieren/brlib/wiki/Player.update_team_name)
+    * [`Player.update_team_names`](https://github.com/john-bieren/brlib/wiki/Player.update_team_names)
 * [`Team`](https://github.com/john-bieren/brlib/wiki/Team)
     * [`Team.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Team.add_no_hitters)
+    * [`Team.update_team_names`](https://github.com/john-bieren/brlib/wiki/Team.update_team_names)
+    * [`Team.update_venue_names`](https://github.com/john-bieren/brlib/wiki/Team.update_venue_names)
 
 ### `get` Functions
 
@@ -44,6 +46,8 @@ Aggregate the contents of multiple data class objects into a single object for e
     * [`PlayerSet.update_team_names`](https://github.com/john-bieren/brlib/wiki/PlayerSet.update_team_names)
 * [`TeamSet`](https://github.com/john-bieren/brlib/wiki/TeamSet)
     * [`TeamSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/TeamSet.add_no_hitters)
+    * [`TeamSet.update_team_names`](https://github.com/john-bieren/brlib/wiki/TeamSet.update_team_names)
+    * [`TeamSet.update_venue_names`](https://github.com/john-bieren/brlib/wiki/TeamSet.update_venue_names)
 
 ### Other Functions
 
@@ -57,4 +61,5 @@ Aggregate the contents of multiple data class objects into a single object for e
 
 ### Other
 
+* [DataFrames Info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info)
 * [Team Abbreviation Handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling)

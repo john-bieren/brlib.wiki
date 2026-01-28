@@ -2,7 +2,7 @@ Deletes all files in the cache directory. The cache will be replenished when nec
 
 ## Parameters
 
-None.
+None
 
 ## Returns
 

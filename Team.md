@@ -18,6 +18,14 @@ Statistics and information from a team. Can be initialized by specifying `team`,
 
     Whether to populate the no-hitter columns in the `Team.pitching` DataFrame, which are empty by default (may require an additional request). If no value is passed, the value of `options.add_no_hitters` is used.
 
+* `update_team_names`: `bool` or `None`, default `None`
+
+    Whether to standardize team names such that teams are identified by one name, excluding relocations. If no value is passed, the value of `options.update_team_names` is used.
+
+* `update_venue_names`: `bool` or `None`, default `None`
+
+    Whether to standardize venue name such that venues are identified by one name. If no value is passed, the value of `options.update_venue_names` is used.
+
 ## Attributes
 
 * `id`: `str`
@@ -31,18 +39,22 @@ Statistics and information from a team. Can be initialized by specifying `team`,
 * `info`: `pandas.DataFrame`
 
     Contains information about the team, its results, and its personnel.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.info-and-TeamSet.info)
 
 * `batting`: `pandas.DataFrame`
 
     Contains the team's batting and baserunning stats from the two batting tables.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.batting-and-TeamSet.batting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains the team's pitching stats from the two pitching tables.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.pitching-and-TeamSet.pitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains the team's fielding stats from the standard fielding table.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.fielding-and-TeamSet.fielding)
 
 * `players`: `list[str]`
 

@@ -14,6 +14,10 @@ Statistics and information from a player. Can be initialized by specifying `play
 
     Whether to populate the no-hitter columns in the `Player.pitching` DataFrame, which are empty by default (may require an additional request). If no value is passed, the value of `options.add_no_hitters` is used.
 
+* `update_team_names`: `bool` or `None`, default `None`
+
+    Whether to standardize team name in `Player.info["Draft Team"]` such that teams are identified by one name, excluding relocations. If no value is passed, the value of `options.update_team_names` is used.
+
 ## Attributes
 
 * `id`: `str`
@@ -27,26 +31,31 @@ Statistics and information from a player. Can be initialized by specifying `play
 * `info`: `pandas.DataFrame`
 
     Contains biographical information about the player.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.info-and-PlayerSet.info)
 
 * `bling`: `pandas.DataFrame`
 
     Contains the player's career accolades as displayed by the banners in the upper right-hand corner of their page.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.bling-and-PlayerSet.bling)
 
 * `batting`: `pandas.DataFrame`
 
     Contains the player's batting and baserunning stats from the three batting tables.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.batting-and-PlayerSet.batting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains the player's pitching stats from the three pitching tables.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.pitching-and-PlayerSet.pitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains the player's fielding stats from the standard fielding table.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Player.fielding-and-PlayerSet.fielding)
 
 * `relatives`: `dict[str: list[str]]`
 
-    The player's relationships with other major leaguers. The relationships are they keys, and the values list the players. These values can be inputs to `get_players`.
+    The player's relationships with other major-leaguers. The relationships are they keys, and the values list the players. These values can be inputs to `get_players`.
 
 * `teams`: `list[tuple[str, str]]`
 
@@ -64,4 +73,4 @@ Load a player:
 ## Methods
 
 * [`Player.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Player.add_no_hitters)
-* [`Player.update_team_name`](https://github.com/john-bieren/brlib/wiki/Player.update_team_name)
+* [`Player.update_team_names`](https://github.com/john-bieren/brlib/wiki/Player.update_team_names)

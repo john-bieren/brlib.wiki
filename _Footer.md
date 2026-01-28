@@ -1,9 +1,11 @@
+# brlib v0.2.0
+
 > [!IMPORTANT]
 > brlib is in beta, breaking changes are possible until the release of version 1.
 
 ## brlib Usage Notes
 
-* Unless otherwise noted, string arguments are case insensitive.
+* Unless otherwise noted, string arguments are case-insensitive.
 * Between major versions, DataFrames may have new columns added between existing ones, so locating columns by index is risky.
 
 ## Data Use

@@ -2,7 +2,7 @@ Standardizes venue names such that venues are identified by one name.
 
 ## Parameters
 
-None.
+None
 
 ## Returns
 

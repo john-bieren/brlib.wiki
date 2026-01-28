@@ -31,6 +31,14 @@ Statistics and information from a game. Can be initialized by specifying `home_t
 
     Whether to populate the no-hitter columns in the `Game.pitching` DataFrame, which are empty by default (may require an additional request). If no value is passed, the value of `options.add_no_hitters` is used.
 
+* `update_team_names`: `bool` or `None`, default `None`
+
+    Whether to standardize team names such that teams are identified by one name, excluding relocations. If no value is passed, the value of `options.update_team_names` is used.
+
+* `update_venue_names`: `bool` or `None`, default `None`
+
+    Whether to standardize venue name such that venues are identified by one name. If no value is passed, the value of `options.update_venue_names` is used.
+
 ## Attributes
 
 * `id`: `str`
@@ -44,30 +52,36 @@ Statistics and information from a game. Can be initialized by specifying `home_t
 * `info`: `pandas.DataFrame`
 
     Contains information about the game and its circumstances.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.info-and-GameSet.info)
 
 * `batting`: `pandas.DataFrame`
 
     Contains batting and baserunning stats from the batting tables and the information beneath them.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.batting-and-GameSet.batting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains pitching stats from the pitching tables and the information beneath them.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.pitching-and-GameSet.pitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains fielding stats from the batting tables and the information beneath them.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.fielding-and-GameSet.fielding)
 
 * `team_info`: `pandas.DataFrame`
 
     Contains information about the teams involved in the game.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.team_info-and-GameSet.team_info)
 
 * `ump_info`: `pandas.DataFrame`
 
     Contains the names and positions of the game's umpires.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Game.ump_info-and-GameSet.ump_info)
 
 * `linescore`: `pandas.DataFrame`
 
-    Contains the game's linescore, a box score fixture which displays the teams' run totals by inning, among other stats.
+    Contains the game's linescore, a box score fixture which displays the teams' run totals by inning, and their total runs, hits, and errors.
 
 * `players`: `list[str]`
 
@@ -97,4 +111,4 @@ Load an All-Star Game:
 
 * [`Game.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Game.add_no_hitters)
 * [`Game.update_team_names`](https://github.com/john-bieren/brlib/wiki/Game.update_team_names)
-* [`Game.update_venue_name`](https://github.com/john-bieren/brlib/wiki/Game.update_venue_name)
+* [`Game.update_venue_names`](https://github.com/john-bieren/brlib/wiki/Game.update_venue_names)

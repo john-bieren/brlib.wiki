@@ -11,22 +11,27 @@ The aggregated contents of multiple `Team` objects.
 * `info`: `pandas.DataFrame`
 
     Contains information about the teams, their results, and their personnel.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.info-and-TeamSet.info)
 
 * `batting`: `pandas.DataFrame`
 
     Contains the teams' batting and baserunning stats.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.batting-and-TeamSet.batting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains the teams' pitching stats.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.pitching-and-TeamSet.pitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains the teams' fielding stats.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#Team.fielding-and-TeamSet.fielding)
 
 * `records`: `pandas.DataFrame`
 
     Contains the teams' regular season records by franchise.
+    [See columns](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#GameSet.records-and-TeamSet.records)
 
 * `players`: `list[str]`
 

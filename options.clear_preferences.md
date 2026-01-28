@@ -2,7 +2,7 @@ Resets option preferences for current and future sessions.
 
 ## Parameters
 
-None.
+None
 
 ## Returns
 

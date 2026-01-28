@@ -2,7 +2,7 @@ Populates the no-hitter columns in the `GameSet.pitching` DataFrame, which are e
 
 ## Parameters
 
-None.
+None
 
 ## Returns
 

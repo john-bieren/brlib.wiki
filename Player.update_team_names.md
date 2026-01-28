@@ -2,7 +2,7 @@ Standardizes team name in `Player.info["Draft Team"]` such that teams are identi
 
 ## Parameters
 
-None.
+None
 
 ## Returns
 
@@ -15,7 +15,7 @@ None.
 >>> p.info["Draft Team"]
 0    Florida Marlins
 Name: Draft Team, dtype: object
->>> p.update_team_name()
+>>> p.update_team_names()
 >>> p.info["Draft Team"]
 0    Miami Marlins
 Name: Draft Team, dtype: object

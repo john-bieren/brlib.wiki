@@ -2,7 +2,7 @@ Standardizes team names such that teams are identified by one name, excluding re
 
 ## Parameters
 
-None.
+None
 
 ## Returns
 
