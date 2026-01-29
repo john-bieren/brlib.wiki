@@ -235,7 +235,7 @@ Descriptive information about the DataFrames produced by brlib
 
 1. Input order in `GameSet()` (only for `GameSet.fielding`)
 2. `Home/Away`: away -> home
-4. Source order (batting table)
+3. Source order (batting table)
 </details>
 
 <details>
