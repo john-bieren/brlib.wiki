@@ -72,3 +72,5 @@ Load a team:
 ## Methods
 
 * [`Team.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Team.add_no_hitters)
+* [`Team.update_team_names`](https://github.com/john-bieren/brlib/wiki/Team.update_team_names)
+* [`Team.update_venue_names`](https://github.com/john-bieren/brlib/wiki/Team.update_venue_names)
