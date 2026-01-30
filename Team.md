@@ -39,22 +39,22 @@ Statistics and information from a team. Can be initialized by specifying `team`,
 * `info`: `pandas.DataFrame`
 
     Contains information about the team, its results, and its personnel.
-    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teaminfo-and-teamsetinfo)
+    [See DataFrame info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teaminfo-and-teamsetinfo)
 
 * `batting`: `pandas.DataFrame`
 
     Contains the team's batting and baserunning stats from the two batting tables.
-    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teambatting-and-teamsetbatting)
+    [See DataFrame info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teambatting-and-teamsetbatting)
 
 * `pitching`: `pandas.DataFrame`
 
     Contains the team's pitching stats from the two pitching tables.
-    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teampitching-and-teamsetpitching)
+    [See DataFrame info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teampitching-and-teamsetpitching)
 
 * `fielding`: `pandas.DataFrame`
 
     Contains the team's fielding stats from the standard fielding table.
-    [See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teamfielding-and-teamsetfielding)
+    [See DataFrame info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teamfielding-and-teamsetfielding)
 
 * `players`: `list[str]`
 

@@ -1,5 +1,5 @@
 Returns a DataFrame of basic information about all players in major league history.
-[See info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#all_major_leaguers)
+[See DataFrame info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#all_major_leaguers)
 
 ## Parameters
 
