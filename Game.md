@@ -81,7 +81,7 @@ Statistics and information from a game. Can be initialized by specifying `home_t
 
 * `linescore`: `pandas.DataFrame`
 
-    Contains the game's linescore, a box score fixture which displays the teams' run totals by inning, and their total runs, hits, and errors.
+    Contains the game's linescore, a box score fixture which displays the teams' run totals by inning, as well as their total runs, hits, and errors.
 
 * `players`: `list[str]`
 

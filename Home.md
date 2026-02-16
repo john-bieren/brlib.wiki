@@ -1,4 +1,7 @@
-## Directory
+A library for collecting baseball statistics from
+[Baseball Reference](https://www.baseball-reference.com).
+
+## API Reference
 
 ### Data Classes
 
@@ -31,7 +34,7 @@ Find inputs to the `get` functions based on search parameters.
 * [`find_asg`](https://github.com/john-bieren/brlib/wiki/find_asg)
 * [`find_games`](https://github.com/john-bieren/brlib/wiki/find_games)
 * [`find_teams`](https://github.com/john-bieren/brlib/wiki/find_teams)
-* In most cases, the best way to find players of interest is to use the `players` attribute of a `Game` or `Team`. The `all_major_leaguers` function can also be used, but you must handle filtering of the results and conversion into a valid `get_players` input.
+* In most cases, the best way to find players of interest is to use the `players` attribute of a `Game` or `Team`. The `all_players` function can also be used, but you must handle filtering of the results and conversion into a valid `get_players` input.
 
 ### `Set` Classes
 
@@ -51,7 +54,7 @@ Aggregate the contents of multiple data class objects into a single object for e
 
 ### Other Functions
 
-* [`all_major_leaguers`](https://github.com/john-bieren/brlib/wiki/all_major_leaguers)
+* [`all_players`](https://github.com/john-bieren/brlib/wiki/all_players)
 
 ### [`options`](https://github.com/john-bieren/brlib/wiki/options)
 

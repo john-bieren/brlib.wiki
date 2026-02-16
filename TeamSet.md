@@ -4,7 +4,7 @@ The aggregated contents of multiple `Team` objects.
 
 * `teams`: `list[Team]`
 
-    The list of the teams to aggregate.
+    The non-empty list of the Teams to aggregate.
 
 ## Attributes
 
@@ -30,7 +30,7 @@ The aggregated contents of multiple `Team` objects.
 
 * `records`: `pandas.DataFrame`
 
-    Contains the teams' regular season records by franchise.
+    Contains the teams' cumulative regular season records by franchise.
     [See DataFrame info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gamesetrecords-and-teamsetrecords)
 
 * `players`: `list[str]`

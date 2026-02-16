@@ -4,7 +4,7 @@ The aggregated contents of multiple `Game` objects.
 
 * `games`: `list[Game]`
 
-    The list of the games to aggregate.
+    The non-empty list of the Games to aggregate.
 
 ## Attributes
 

@@ -1,11 +1,12 @@
 Descriptive information about the DataFrames produced by brlib
 
-### `all_major_leaguers`
+### `all_players`
 
 <details>
 <summary>See sort</summary>
 
 1. `Player ID`: alphabetical
+
 </details>
 
 <details>
@@ -16,6 +17,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Career Start`
 * `Career End`
 * `Active`
+
 </details>
 
 ### `GameSet.records` and `TeamSet.records`
@@ -24,6 +26,7 @@ Descriptive information about the DataFrames produced by brlib
 <summary>See sort</summary>
 
 1. `Franchise`: alphabetical
+
 </details>
 
 <details>
@@ -34,7 +37,8 @@ Descriptive information about the DataFrames produced by brlib
 * `Wins`
 * `Losses`
 * `Ties`
-* `Win %`
+* `Win%`
+
 </details>
 
 ### `Game.info` and `GameSet.info`
@@ -43,6 +47,7 @@ Descriptive information about the DataFrames produced by brlib
 <summary>See sort</summary>
 
 1. Input order in `GameSet()` (only for `GameSet.info`)
+
 </details>
 
 <details>
@@ -65,7 +70,8 @@ Descriptive information about the DataFrames produced by brlib
 * `Start Time`
 * `Attendance`
 * `Venue`
-* `Game Duration`
+* `Duration`
+* `Surface`
 * `Innings`
 * `Field Condition`
 * `Temperature`
@@ -74,6 +80,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Weather`
 * `Precipitation`
 * `Game Type`
+
 </details>
 
 ### `Game.batting` and `GameSet.batting`
@@ -128,16 +135,16 @@ Descriptive information about the DataFrames produced by brlib
 * `IBB`
 * `SB`
 * `CS`
-* `Picked Off`
+* `Pick`
 * `2B SB`
 * `3B SB`
 * `HP SB`
 * `2B CS`
 * `3B CS`
 * `HP CS`
-* `1B Picked Off`
-* `2B Picked Off`
-* `3B Picked Off`
+* `1B Pick`
+* `2B Pick`
+* `3B Pick`
 * `2-Out RBI`
 * `LOB`
     * Only available on team totals rows
@@ -153,6 +160,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Result for Team`
 * `Home/Away`
 * `Game ID`
+
 </details>
 
 ### `Game.pitching` and `GameSet.pitching`
@@ -163,6 +171,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `GameSet()` (only for `GameSet.pitching`)
 2. `Home/Away`: away -> home
 3. Source order
+
 </details>
 
 <details>
@@ -175,7 +184,7 @@ Descriptive information about the DataFrames produced by brlib
 * `H`
 * `R`
 * `ER`
-    * Team total missing in All-Star Games
+    * Team totals missing in All-Star Games
 * `BB`
 * `SO`
 * `HR`
@@ -224,6 +233,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Result for Team`
 * `Home/Away`
 * `Game ID`
+
 </details>
 
 ### `Game.fielding` and `GameSet.fielding`
@@ -236,6 +246,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `GameSet()` (only for `GameSet.fielding`)
 2. `Home/Away`: away -> home
 3. Source order (batting table)
+
 </details>
 
 <details>
@@ -251,18 +262,18 @@ Descriptive information about the DataFrames produced by brlib
 * `TP`
 * `OFA`
 * `PB`
-* `SBA`
-* `RTO`
-* `Pickoffs`
-* `2B SBA`
-* `3B SBA`
-* `HP SBA`
-* `2B RTO`
-* `3B RTO`
-* `HP RTO`
-* `1B Pickoffs`
-* `2B Pickoffs`
-* `3B Pickoffs`
+* `SB`
+* `CS`
+* `Pick`
+* `2B SB`
+* `3B SB`
+* `HP SB`
+* `2B CS`
+* `3B CS`
+* `HP CS`
+* `1B Pick`
+* `2B Pick`
+* `3B Pick`
 * `Team`
 * `Team ID`
     * Missing for All-Star teams
@@ -273,6 +284,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Result for Team`
 * `Home/Away`
 * `Game ID`
+
 </details>
 
 ### `Game.team_info` and `GameSet.team_info`
@@ -282,6 +294,7 @@ Descriptive information about the DataFrames produced by brlib
 
 1. Input order in `GameSet()` (only for `GameSet.team_info`)
 2. `Team ID`: alphabetic
+
 </details>
 
 <details>
@@ -298,6 +311,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Result`
 * `Home/Away`
 * `Game ID`
+
 </details>
 
 ### `Game.ump_info` and `GameSet.ump_info`
@@ -307,6 +321,7 @@ Descriptive information about the DataFrames produced by brlib
 
 1. Input order in `GameSet()` (only for `GameSet.batting`)
 2. `Position`: HP -> 1B -> 2B -> 3B -> LF -> RF
+
 </details>
 
 <details>
@@ -315,6 +330,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Game ID`
 * `Position`
 * `Umpire`
+
 </details>
 
 ### `Player.info` and `PlayerSet.info`
@@ -323,6 +339,7 @@ Descriptive information about the DataFrames produced by brlib
 <summary>See sort</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.info`)
+
 </details>
 
 <details>
@@ -337,14 +354,14 @@ Descriptive information about the DataFrames produced by brlib
 * `Birth Date`
     * Incomplete dates are excluded
 * `Birth City`
-* `Birth State`
+* `Birth State/Province`
 * `Birth Country`
 * `Death Date`
     * Incomplete dates are excluded
 * `Age At Death`
 * `Age At Death (Days)`
 * `Death City`
-* `Death State`
+* `Death State/Province`
 * `Death Country`
 * `Draft Team`
 * `Draft Round`
@@ -366,7 +383,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Last Game Age (Days)`
 * `HOF Year`
 * `HOF Type`
-* `HOF %`
+* `HOF%`
 * `Exceeded Rookie Limits`
 * `Full Name`
 * `bWAR`
@@ -374,6 +391,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Minimum Career Earnings`
 * `Teams Played For`
 * `Most Teams in a Year`
+
 </details>
 
 ### `Player.bling` and `PlayerSet.bling`
@@ -382,6 +400,7 @@ Descriptive information about the DataFrames produced by brlib
 <summary>See sort</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.bling`)
+
 </details>
 
 <details>
@@ -411,6 +430,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Wilson ODP`
 * `Rolaids`
 * `Manager of the Year`
+
 </details>
 
 ### `Player.batting` and `PlayerSet.batting`
@@ -421,6 +441,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `PlayerSet()` (only for `PlayerSet.batting`)
 2. `Game Type`: regular season -> postseason
 3. Source order
+
 </details>
 
 <details>
@@ -505,6 +526,7 @@ Descriptive information about the DataFrames produced by brlib
 * `ROY Finish`
 * `LCS MVP`
 * `WS MVP`
+
 </details>
 
 ### `Player.pitching` and `PlayerSet.pitching`
@@ -515,6 +537,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `PlayerSet()` (only for `PlayerSet.pitching`)
 2. `Game Type`: regular season -> postseason
 3. Source order
+
 </details>
 
 <details>
@@ -602,6 +625,7 @@ Descriptive information about the DataFrames produced by brlib
 * `NH`
 * `PG`
 * `CNH`
+
 </details>
 
 ### `Player.fielding` and `PlayerSet.fielding`
@@ -612,6 +636,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `PlayerSet()` (only for `PlayerSet.batting`)
 2. `Game Type`: regular season -> postseason
 3. Source order
+
 </details>
 
 <details>
@@ -661,6 +686,7 @@ Descriptive information about the DataFrames produced by brlib
 * `ROY Finish`
 * `LCS MVP`
 * `WS MVP`
+
 </details>
 
 ### `Team.info` and `TeamSet.info`
@@ -669,6 +695,7 @@ Descriptive information about the DataFrames produced by brlib
 <summary>See sort</summary>
 
 1. Input order in `TeamSet()` (only for `TeamSet.info`)
+
 </details>
 
 <details>
@@ -682,7 +709,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Ties`
 * `Division Finish`
 * `Division`
-* `Playoff Finish`
+* `Postseason Finish`
 * `Managers`
 * `President`
 * `General Manager`
@@ -697,9 +724,14 @@ Descriptive information about the DataFrames produced by brlib
 * `One-Year Pitching Park Factor`
 * `Pythagorean Wins`
 * `Pythagorean Losses`
+* `Runs`
+* `Runs Allowed`
 * `Team Gold Glove`
 * `Pennant`
 * `World Series`
+* `Number of Players`
+* `Number of Pitchers`
+
 </details>
 
 ### `Team.batting` and `TeamSet.batting`
@@ -710,6 +742,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `TeamSet()` (only for `TeamSet.batting`)
 2. `Game Type`: regular season -> postseason
 3. `Player ID`: reverse alphabetical
+
 </details>
 
 <details>
@@ -773,6 +806,7 @@ Descriptive information about the DataFrames produced by brlib
 * `ROY Finish`
 * `LCS MVP`
 * `WS MVP`
+
 </details>
 
 ### `Team.pitching` and `TeamSet.pitching`
@@ -783,6 +817,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `TeamSet()` (only for `TeamSet.pitching`)
 2. `Game Type`: regular season -> postseason
 3. `Player ID`: reverse alphabetical
+
 </details>
 
 <details>
@@ -852,6 +887,7 @@ Descriptive information about the DataFrames produced by brlib
 * `NH`
 * `PG`
 * `CNH`
+
 </details>
 
 ### `Team.fielding` and `TeamSet.fielding`
@@ -862,6 +898,7 @@ Descriptive information about the DataFrames produced by brlib
 1. Input order in `TeamSet()` (only for `TeamSet.fielding`)
 2. `Game Type`: regular season -> postseason
 3. `Player ID`: reverse alphabetical
+
 </details>
 
 <details>
@@ -907,4 +944,5 @@ Descriptive information about the DataFrames produced by brlib
 * `ROY Finish`
 * `LCS MVP`
 * `WS MVP`
+
 </details>
