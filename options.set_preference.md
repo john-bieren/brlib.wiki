@@ -8,7 +8,8 @@ Changes the default value of an option for current and future sessions.
 
 * `value`: `Any`
 
-    The new default value. Must use the correct type for the given option. Use `None` to remove a preference.
+    The new default value. Must use the correct type for the given option. Use `None` to
+    remove a preference.
 
 ## Returns
 

@@ -1,4 +1,5 @@
-Standardizes team names in `PlayerSet.info["Draft Team"]` such that teams are identified by one name, excluding relocations.
+Standardizes team names in `PlayerSet.info["Draft Team"]` such that teams are identified by
+one name, excluding relocations.
 
 ## Parameters
 

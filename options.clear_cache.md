@@ -1,4 +1,5 @@
-Deletes all files in the cache directory. The cache will be replenished when necessary in a future session, but the deleted data will persist for the duration of the current session.
+Deletes all files in the cache directory. The cache will be replenished when necessary in a
+future session, but the deleted data will persist for the duration of the current session.
 
 ## Parameters
 

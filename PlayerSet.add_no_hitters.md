@@ -1,4 +1,6 @@
-Populates the no-hitter columns in the `PlayerSet.pitching` DataFrame, which are empty by default (may require an additional request). You can change this behavior with [`options.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/options).
+Populates the no-hitter columns in the `PlayerSet.pitching` DataFrame, which are empty by
+default (may require an additional request). You can change this behavior with
+[`options.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/options).
 
 ## Parameters
 

@@ -1,22 +1,28 @@
-Options to change brlib's behavior which can be read or set using attributes. When setting an option's value, the type must match that of the option's default value, unless the assigned value is `None`, which removes a previous assignment.
+Options to change brlib's behavior which can be read or set using attributes. When setting an
+option's value, the type must match that of the option's default value, unless the assigned
+value is `None`, which removes a previous assignment.
 
 ## Attributes
 
 * `add_no_hitters`, default `False`
 
-    Default value for `add_no_hitters` arguments when initializing `Game`, `Player`, and `Team` objects.
+    Default value for `add_no_hitters` arguments when initializing `Game`, `Player`, and `Team`
+    objects.
 
 * `update_team_names`, default `False`
 
-    Default value for `update_team_names` arguments when initializing `Game`, `Player`, and `Team` objects.
+    Default value for `update_team_names` arguments when initializing `Game`, `Player`, and
+    `Team` objects.
 
 * `update_venue_names`, default `False`
 
-    Default value for `update_venue_names` arguments when initializing `Game`, `Player`, and `Team` objects.
+    Default value for `update_venue_names` arguments when initializing `Game`, `Player`, and
+    `Team` objects.
 
 * `request_buffer`, default `2.015`
 
-    Buffer, in seconds, between requests. Necessary to obey Baseball Reference's [rate limit](https://www.sports-reference.com/429.html).
+    Buffer, in seconds, between requests. Necessary to obey Baseball Reference's [rate
+    limit](https://www.sports-reference.com/429.html).
 
 * `timeout_limit`, default `10`
 
@@ -28,11 +34,13 @@ Options to change brlib's behavior which can be read or set using attributes. Wh
 
 * `pb_format`, default `"{percentage:3.2f}%|{bar}{r_bar}"`
 
-    The format of the progress bar. The value is passed to the tqdm `bar_format` argument. For more, read the tqdm [docs](https://tqdm.github.io/docs/tqdm).
+    The format of the progress bar. The value is passed to the tqdm `bar_format` argument. For
+    more, read the tqdm [docs](https://tqdm.github.io/docs/tqdm).
 
 * `pb_color`, default `"#cccccc"`
 
-    The color of the progress bar. The value is passed to the tqdm `colour` argument. For more, read the tqdm [docs](https://tqdm.github.io/docs/tqdm).
+    The color of the progress bar. The value is passed to the tqdm `colour` argument. For more,
+    read the tqdm [docs](https://tqdm.github.io/docs/tqdm).
 
 * `pb_disable`, default `False`
 

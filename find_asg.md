@@ -4,7 +4,8 @@ Returns a list of All-Star Game tuples which can be an input to `get_games`.
 
 * `seasons`: `str` or `list[str]`, default `"all"`
 
-    A year, inclusive range of years (e.g. `"2017-2019"`), `"all"`, or a list of multiple such inputs which specify the seasons from which to find All-Star Games.
+    A year, inclusive range of years (e.g. `"2017-2019"`), `"all"`, or a list of multiple such
+    inputs which specify the seasons from which to find All-Star Games.
 
 ## Returns
 
