@@ -85,9 +85,11 @@ Descriptive information about the DataFrames produced by brlib
 
 ### `Game.batting` and `GameSet.batting`
 
-* Some stats are missing in All-Star Games, and the team totals for these stats are often incorrectly listed on Baseball Reference as 0
+* Some stats are missing in All-Star Games, and the team totals for these stats are often
+  incorrectly listed on Baseball Reference as 0
 
-* If a player illegally returns to a game after being substituted out, their stats are combined into their first row, and their second row is omitted
+* If a player illegally returns to a game after being substituted out, their stats are combined into
+  their first row, and their second row is omitted
 
 <details>
 <summary>See sort</summary>
@@ -248,7 +250,8 @@ Descriptive information about the DataFrames produced by brlib
 
 ### `Game.fielding` and `GameSet.fielding`
 
-* If a player illegally returns to a game after being substituted out, their stats are combined into their first row, and their second row is omitted
+* If a player illegally returns to a game after being substituted out, their stats are combined into
+  their first row, and their second row is omitted
 
 <details>
 <summary>See sort</summary>

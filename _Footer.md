@@ -6,8 +6,10 @@
 ## brlib Usage Notes
 
 * Unless otherwise noted, string arguments are case-insensitive.
-* Between major versions, DataFrames may have new columns added between existing ones, so locating columns by index is risky.
+* Between major versions, DataFrames may have new columns added between existing ones, so locating
+  columns by index is risky.
 
 ## Data Use
 
-Since brlib gathers data from Baseball Reference, your use of this data is subject to their [data use policy](https://www.sports-reference.com/data_use.html).
+Since brlib gathers data from Baseball Reference, your use of this data is subject to their
+[data use policy](https://www.sports-reference.com/data_use.html).

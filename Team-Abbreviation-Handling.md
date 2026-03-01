@@ -1,24 +1,34 @@
 ## What are the Correct Abbreviations?
 
-You can see each team's abbreviation on Baseball Reference [here](https://www.baseball-reference.com/about/team_IDs.shtml).
+You can see each team's abbreviation on Baseball Reference
+[here](https://www.baseball-reference.com/about/team_IDs.shtml).
 
 ## Era Adjustment
 
-Era adjustment allows abbreviations which are associated with a franchise for part of its history to refer to the franchise at any point during its history. This means that if you use `"KCA"` (for the Kansas City Athletics) to refer to a team in 1950, when the Athletics were in Philadelphia under the abbreviation `"PHA"`, your input will be interpreted as if it were `"PHA"`.
+Era adjustment allows abbreviations which are associated with a franchise for part of its history to
+refer to the franchise at any point during its history. This means that if you use `"KCA"` (for the
+Kansas City Athletics) to refer to a team in 1950, when the Athletics were in Philadelphia under the
+abbreviation `"PHA"`, your input will be interpreted as if it were `"PHA"`.
 
 ```
 >>> br.find_teams("KCA", "1950")
 [('PHA', '1950')]
 ```
 
-This allows for one abbreviation to be given when referring to ranges of years in which multiple abbreviations were used.
+This allows for one abbreviation to be given when referring to ranges of years in which multiple
+abbreviations were used.
 
 ```
 >>> br.find_teams("TBR", "2006-2009")
 [('TBD', '2006'), ('TBD', '2007'), ('TBR', '2008'), ('TBR', '2009')]
 ```
 
-In rare cases, this behavior can result in one abbreviation referring to multiple teams. One such case is `"BAL"` in 1914 and 1915, when the Federal League's Baltimore Terrapins have the abbreviation `"BAL"`, but the St. Louis Browns, under the abbreviation `"SLB"`, are also active and are part of the same franchise as the Baltimore Orioles, whose abbreviation is `"BAL"`. In these cases, results are returned for both teams. For this reason, era adjustment is not used when inputs must resolve to a single team.
+In rare cases, this behavior can result in one abbreviation referring to multiple teams. One such
+case is `"BAL"` in 1914 and 1915, when the Federal League's Baltimore Terrapins have the
+abbreviation `"BAL"`, but the St. Louis Browns, under the abbreviation `"SLB"`, are also active and
+are part of the same franchise as the Baltimore Orioles, whose abbreviation is `"BAL"`. In these
+cases, results are returned for both teams. For this reason, era adjustment is not used when inputs
+must resolve to a single team.
 
 ```
 >>> br.find_teams("BAL", "1915")
@@ -27,7 +37,10 @@ In rare cases, this behavior can result in one abbreviation referring to multipl
 
 ## Aliases
 
-Some teams have different abbreviations in box score URLs than they do across the rest of the site. These aliases are accepted as valid inputs by the `Game` constructor and `get_games`. This means that the abbreviation which appears in a box score's URL will always work with these functions. However, the rest of the library does not recognize aliases.
+Some teams have different abbreviations in box score URLs than they do across the rest of the site.
+These aliases are accepted as valid inputs by the `Game` constructor and `get_games`. This means
+that the abbreviation which appears in a box score's URL will always work with these functions.
+However, the rest of the library does not recognize aliases.
 
 ```
 >>> br.Game("NYA", "20170827", "0").name    
