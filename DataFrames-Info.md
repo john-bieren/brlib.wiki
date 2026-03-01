@@ -85,7 +85,7 @@ Descriptive information about the DataFrames produced by brlib
 
 ### `Game.batting` and `GameSet.batting`
 
-* Some stats are missing in All-Star Games, and the team totals for these stats are often incorrectly listed as 0 on Baseball Reference
+* Some stats are missing in All-Star Games, and the team totals for these stats are often incorrectly listed on Baseball Reference as 0
 
 * If a player illegally returns to a game after being substituted out, their stats are combined into their first row, and their second row is omitted
 
@@ -112,9 +112,17 @@ Descriptive information about the DataFrames produced by brlib
 * `SO`
 * `PA`
 * `BA`
+    * For team totals, this is the team's BA in the game
+    * For players, this is their BA in games of the same type, as of the conclusion of the game
 * `OBP`
+    * For team totals, this is the team's OBP in the game
+    * For players, this is their OBP in games of the same type, as of the conclusion of the game
 * `SLG`
+    * For team totals, this is the team's SLG in the game
+    * For players, this is their SLG in games of the same type, as of the conclusion of the game
 * `OPS`
+    * For team totals, this is the team's OPS in the game
+    * For players, this is their OPS in games of the same type, as of the conclusion of the game
 * `Pit`
 * `Str`
 * `WPA`
@@ -147,9 +155,9 @@ Descriptive information about the DataFrames produced by brlib
 * `3B Pick`
 * `2-Out RBI`
 * `LOB`
-    * Only available on team totals rows
+    * Only available on team totals
 * `RISP`
-    * Only available on team totals rows
+    * Only available on team totals
 * `Team`
 * `Team ID`
     * Missing for All-Star teams
@@ -189,6 +197,8 @@ Descriptive information about the DataFrames produced by brlib
 * `SO`
 * `HR`
 * `ERA`
+    * For team totals, this is the team's ERA in the game
+    * For players, this is their ERA in games of the same type, as of the conclusion of the game
 * `BF`
 * `Pit`
 * `Str`
@@ -220,9 +230,9 @@ Descriptive information about the DataFrames produced by brlib
 * `WP`
 * `HBP`
 * `IBB`
-* `NH`
-* `PG`
-* `CNH`
+* `NH`: No-Hitters
+* `PG`: Perfect Games
+* `CNH`: Combined No-Hitters
 * `Team`
 * `Team ID`
     * Missing for All-Star teams
@@ -260,7 +270,7 @@ Descriptive information about the DataFrames produced by brlib
 * `E`
 * `DP`
 * `TP`
-* `OFA`
+* `OFA`: Outfield Assists
 * `PB`
 * `SB`
 * `CS`
@@ -305,7 +315,7 @@ Descriptive information about the DataFrames produced by brlib
     * Missing for All-Star teams
 * `Score`
 * `Record`
-    * Including the result of the game
+    * As of the conclusion of the game
 * `Previous Game ID`
 * `Next Game ID`
 * `Result`
@@ -451,8 +461,10 @@ Descriptive information about the DataFrames produced by brlib
 * `Player ID`
 * `Season`
 * `Age`
+    * Missing on career totals and 162 game avg
 * `Team`
 * `Team ID`
+    * Missing on career totals, 162 game avg, and multi-team/league season summaries
 * `League`
 * `Game Type`
 * `Batting bWAR`
@@ -519,13 +531,21 @@ Descriptive information about the DataFrames produced by brlib
 * `XBT%`
 * `Salary`
 * `AS`
+    * Career totals not calculated, can be found in `bling`
 * `GG`
+    * Career totals not calculated, can be found in `bling`
 * `SS`
+    * Career totals not calculated, can be found in `bling`
 * `MVP Finish`
+    * Career totals not calculated, career MVP wins can be found in `bling`
 * `CYA Finish`
+    * Career totals not calculated, career CYA wins can be found in `bling`
 * `ROY Finish`
+    * Career totals not calculated, career ROY wins can be found in `bling`
 * `LCS MVP`
+    * Career totals not calculated, can be found in `bling`
 * `WS MVP`
+    * Career totals not calculated, can be found in `bling`
 
 </details>
 
@@ -547,8 +567,10 @@ Descriptive information about the DataFrames produced by brlib
 * `Player ID`
 * `Season`
 * `Age`
+    * Missing on career totals and 162 game avg
 * `Team`
 * `Team ID`
+    * Missing on career totals, 162 game avg, and multi-team/league season summaries
 * `League`
 * `Game Type`
 * `Pitching bWAR`
@@ -615,16 +637,27 @@ Descriptive information about the DataFrames produced by brlib
 * `RE24`
 * `Salary`
 * `AS`
+    * Career totals not calculated, can be found in `bling`
 * `GG`
+    * Career totals not calculated, can be found in `bling`
 * `SS`
+    * Career totals not calculated, can be found in `bling`
 * `MVP Finish`
+    * Career totals not calculated, career MVP wins can be found in `bling`
 * `CYA Finish`
+    * Career totals not calculated, career CYA wins can be found in `bling`
 * `ROY Finish`
+    * Career totals not calculated, career ROY wins can be found in `bling`
 * `LCS MVP`
+    * Career totals not calculated, can be found in `bling`
 * `WS MVP`
-* `NH`
-* `PG`
-* `CNH`
+    * Career totals not calculated, can be found in `bling`
+* `NH`: No-Hitters
+    * Missing on league career totals and 162 game avg
+* `PG`: Perfect Games
+    * Missing on league career totals and 162 game avg
+* `CNH`: Combined No-Hitters
+    * Missing on league career totals and 162 game avg
 
 </details>
 
@@ -646,8 +679,10 @@ Descriptive information about the DataFrames produced by brlib
 * `Player ID`
 * `Season`
 * `Age`
+    * Missing on career totals and 162 game avg
 * `Team`
 * `Team ID`
+    * Missing on career totals, 162 game avg, and multi-team/league season summaries
 * `League`
 * `Game Type`
 * `Position`
@@ -679,13 +714,21 @@ Descriptive information about the DataFrames produced by brlib
 * `Pick`
 * `Salary`
 * `AS`
+    * Career totals not calculated, can be found in `bling`
 * `GG`
+    * Career totals not calculated, can be found in `bling`
 * `SS`
+    * Career totals not calculated, can be found in `bling`
 * `MVP Finish`
+    * Career totals not calculated, career MVP wins can be found in `bling`
 * `CYA Finish`
+    * Career totals not calculated, career CYA wins can be found in `bling`
 * `ROY Finish`
+    * Career totals not calculated, career ROY wins can be found in `bling`
 * `LCS MVP`
+    * Career totals not calculated, can be found in `bling`
 * `WS MVP`
+    * Career totals not calculated, can be found in `bling`
 
 </details>
 
@@ -884,9 +927,9 @@ Descriptive information about the DataFrames produced by brlib
 * `ROY Finish`
 * `LCS MVP`
 * `WS MVP`
-* `NH`
-* `PG`
-* `CNH`
+* `NH`: No-Hitters
+* `PG`: Perfect Games
+* `CNH`: Combined No-Hitters
 
 </details>
 
