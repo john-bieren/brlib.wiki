@@ -42,18 +42,18 @@ The aggregated contents of multiple `Team` objects.
 Aggregate a list of `Team` objects:
 
 ```
->>> t1 = br.Team("SEP", "1969")
->>> t2 = br.Team("MLA", "1901")
+>>> t1 = br.Team("SEP1969")
+>>> t2 = br.Team("MLA1901")
 >>> br.TeamSet([t1, t2])
-TeamSet(Team('SEP', '1969'), Team('MLA', '1901'))
+TeamSet(Team('SEP1969'), Team('MLA1901'))
 ```
 
 Directly pass `get_teams` results:
 
 ```
->>> tl = br.get_teams([("SEP", "1969"), ("MLA", "1901")])
+>>> tl = br.get_teams([("SEP1969"), ("MLA1901")])
 >>> br.TeamSet(tl)
-TeamSet(Team('SEP', '1969'), Team('MLA', '1901'))
+TeamSet(Team('SEP1969'), Team('MLA1901'))
 ```
 
 ## Methods

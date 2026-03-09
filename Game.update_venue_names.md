@@ -11,7 +11,7 @@ None
 ## Example
 
 ```
->>> g = br.Game("FLO", "19940729", "0")
+>>> g = br.Game("FLO199407290")
 >>> g.info["Venue"]
 0    Joe Robbie Stadium
 Name: Venue, dtype: object

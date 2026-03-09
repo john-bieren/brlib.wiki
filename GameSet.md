@@ -46,29 +46,29 @@ The aggregated contents of multiple `Game` objects.
 
 * `players`: `list[str]`
 
-    A list of the players who appeared in the games. Can be an input to `get_players`.
+    A list of the IDs of the players who appeared in the games. Can be an input to `get_players`.
 
-* `teams`: `list[tuple[str, str]]`
+* `teams`: `list[str]`
 
-    A list of the teams involved in the games. Can be an input to `get_teams`.
+    A list of the IDs of the teams involved in the games. Can be an input to `get_teams`.
 
 ## Examples
 
 Aggregate a list of `Game` objects:
 
 ```
->>> g1 = br.Game("SEA", "20180930", "0")
->>> g2 = br.Game("SEA", "20190929", "0")
+>>> g1 = br.Game("SEA201809300")
+>>> g2 = br.Game("SEA201909290")
 >>> br.GameSet([g1, g2])
-GameSet(Game('SEA', '20180930', '0'), Game('SEA', '20190929', '0'))
+GameSet(Game('SEA201809300'), Game('SEA201909290'))
 ```
 
 Directly pass `get_games` results:
 
 ```
->>> gl = br.get_games([("SEA", "20180930", "0"), ("SEA", "20190929", "0")])
+>>> gl = br.get_games([("SEA201809300"), ("SEA201909290")])
 >>> br.GameSet(gl)
-GameSet(Game('SEA', '20180930', '0'), Game('SEA', '20190929', '0'))
+GameSet(Game('SEA201809300'), Game('SEA201909290'))
 ```
 
 ## Methods

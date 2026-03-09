@@ -1,34 +1,13 @@
-Statistics and information from a game. Can be initialized by specifying `home_team`, `date`,
-and `doubleheader`, and the associated page will be loaded automatically. Can also be
-initialized with a previously loaded box score page. If neither of these sets of parameters are
-given, an exception is raised.
+Statistics and information from a game. Can be initialized with a `game_id` argument, or
+with a `page` argument. If neither of these arguments are given, an exception is raised.
 
 ## Parameters
 
-* `home_team`: `str`, default `""`
+* `game_id`: `str`, default `""`
 
-    The home team's abbreviation (e.g. `"sea"`), or, if the game is an All-Star Game,
-    `"allstar"`. Era adjustment is not used, and aliases are accepted. [Read more about team
-    abbreviation handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling).
-
-* `date`: `str`, default `""`
-
-    The date of the game in YYYYMMDD format (e.g. `"20230830"`). Or, if the game is an All-Star
-    Game, the year in YYYY format.
-
-* `doubleheader`: `str`, default `""`
-
-    The game's status as part of a doubleheader:
-    * `"0"` if not part of a doubleheader.
-    * `"1"` if first game of a doubleheader.
-    * `"2"` if second game of a doubleheader.
-    * `"3"` if third game of a tripleheader (i.e.
-    [PIT192010023](https://www.baseball-reference.com/boxes/PIT/PIT192010023.shtml)).
-
-    Or, if the game is an All-Star Game:
-    * `"0"` if only ASG of the year.
-    * `"1"` if first ASG of the year.
-    * `"2"` if second ASG of the year.
+    The unique identifier found in the URL of the game's page (e.g.
+    `"SEA201704160"` or `"2001-allstar-game"`). [Read more about game ID
+    structure](https://github.com/john-bieren/brlib/wiki/Game-ID-Structure).
 
 * `page`: `curl_cffi.requests.Response`, default `curl_cffi.requests.Response()`
 
@@ -99,25 +78,25 @@ given, an exception is raised.
 
 * `players`: `list[str]`
 
-    A list of the players who appeared in the game. Can be an input to `get_players`.
+    A list of the IDs of the players who appeared in the game. Can be an input to `get_players`.
 
-* `teams`: `list[tuple[str, str]]`
+* `teams`: `list[str]`
 
-    A list of the teams involved in the game. Can be an input to `get_teams`.
+    A list of the IDs of the teams involved in the game. Can be an input to `get_teams`.
 
 ## Examples
 
 Load a game:
 
 ```
->>> br.Game("SEA", "20190926", "0").name
+>>> br.Game("SEA201909260").name
 'September 26, 2019, Oakland Athletics vs Seattle Mariners'
 ```
 
 Load an All-Star Game:
 
 ```
->>> br.Game("allstar", "2024", "0").name
+>>> br.Game("2024-allstar-game").name
 '2024 All-Star Game, July 16'
 ```
 

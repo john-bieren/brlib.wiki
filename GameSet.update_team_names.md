@@ -11,8 +11,8 @@ None
 ## Example
 
 ```
->>> g1 = br.Game("KC1", "19550824", "0")
->>> g2 = br.Game("TBA", "20050828", "0")
+>>> g1 = br.Game("KC1195508240")
+>>> g2 = br.Game("TBA200508280")
 >>> gs = br.GameSet([g1, g2])
 >>> gs.info[["Away Team", "Home Team"]]
                        Away Team              Home Team

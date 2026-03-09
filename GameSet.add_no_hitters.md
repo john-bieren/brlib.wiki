@@ -13,34 +13,34 @@ None
 ## Example
 
 ```
->>> g1 = br.Game("SEA", "20120815", "0")
->>> g2 = br.Game("SEA", "20120608", "0")
+>>> g1 = br.Game("SEA201208150")
+>>> g2 = br.Game("SEA201206080")
 >>> gs = br.GameSet([g1, g2])
->>> gs.pitching[["Player", "Team", "NH", "PG", "CNH"]]
-               Player                 Team  NH  PG  CNH
-0   Jeremy Hellickson       Tampa Bay Rays NaN NaN  NaN
-1     Kyle Farnsworth       Tampa Bay Rays NaN NaN  NaN
-2         Team Totals       Tampa Bay Rays NaN NaN  NaN
-3     Félix Hernández     Seattle Mariners NaN NaN  NaN
-4         Team Totals     Seattle Mariners NaN NaN  NaN
-...               ...                  ... ... ...  ...
-11      Stephen Pryor     Seattle Mariners NaN NaN  NaN
-12       Lucas Luetge     Seattle Mariners NaN NaN  NaN
-13     Brandon League     Seattle Mariners NaN NaN  NaN
-14     Tom Wilhelmsen     Seattle Mariners NaN NaN  NaN
-15        Team Totals     Seattle Mariners NaN NaN  NaN
+    >>> gs.pitching[["Player", "Team ID", "NH", "PG", "CNH"]]
+               Player  Team ID  NH  PG  CNH
+0   Jeremy Hellickson  TBR2012 NaN NaN  NaN
+1     Kyle Farnsworth  TBR2012 NaN NaN  NaN
+2         Team Totals  TBR2012 NaN NaN  NaN
+3     Félix Hernández  SEA2012 NaN NaN  NaN
+4         Team Totals  SEA2012 NaN NaN  NaN
+...               ...      ... ... ...  ...
+11      Stephen Pryor  SEA2012 NaN NaN  NaN
+12       Lucas Luetge  SEA2012 NaN NaN  NaN
+13     Brandon League  SEA2012 NaN NaN  NaN
+14     Tom Wilhelmsen  SEA2012 NaN NaN  NaN
+15        Team Totals  SEA2012 NaN NaN  NaN
 >>> gs.add_no_hitters()
->>> gs.pitching[["Player", "Team", "NH", "PG", "CNH"]]
-               Player                 Team   NH   PG  CNH
-0   Jeremy Hellickson       Tampa Bay Rays  0.0  0.0  0.0
-1     Kyle Farnsworth       Tampa Bay Rays  0.0  0.0  0.0
-2         Team Totals       Tampa Bay Rays  0.0  0.0  0.0
-3     Félix Hernández     Seattle Mariners  1.0  1.0  0.0
-4         Team Totals     Seattle Mariners  1.0  1.0  0.0
-...               ...                  ...  ...  ...  ...
-11      Stephen Pryor     Seattle Mariners  0.0  0.0  1.0
-12       Lucas Luetge     Seattle Mariners  0.0  0.0  1.0
-13     Brandon League     Seattle Mariners  0.0  0.0  1.0
-14     Tom Wilhelmsen     Seattle Mariners  0.0  0.0  1.0
-15        Team Totals     Seattle Mariners  0.0  0.0  1.0
+>>> gs.pitching[["Player", "Team ID", "NH", "PG", "CNH"]]
+               Player  Team ID   NH   PG  CNH
+0   Jeremy Hellickson  TBR2012  0.0  0.0  0.0
+1     Kyle Farnsworth  TBR2012  0.0  0.0  0.0
+2         Team Totals  TBR2012  0.0  0.0  0.0
+3     Félix Hernández  SEA2012  1.0  1.0  0.0
+4         Team Totals  SEA2012  1.0  1.0  0.0
+...               ...      ...  ...  ...  ...
+11      Stephen Pryor  SEA2012  0.0  0.0  1.0
+12       Lucas Luetge  SEA2012  0.0  0.0  1.0
+13     Brandon League  SEA2012  0.0  0.0  1.0
+14     Tom Wilhelmsen  SEA2012  0.0  0.0  1.0
+15        Team Totals  SEA2012  0.0  0.0  1.0
 ```

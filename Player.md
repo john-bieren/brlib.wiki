@@ -1,14 +1,13 @@
-Statistics and information from a player. Can be initialized by specifying `player_id`, and the
-associated page will be loaded automatically. Can also be initialized with a previously loaded
-player page. If neither of these parameters are given, an exception is raised.
+Statistics and information from a player. Can be initialized with a `player_id` argument, or
+with a `page` argument. If neither of these arguments are given, an exception is raised.
 
 ## Parameters
 
 * `player_id`: `str`, default `""`
 
-    The first 5 letters of the player's last name, followed by the first two letters of their
-    first name, and two digits as a unique identifier. This ID can be found in the URL of the
-    player's page.
+    The unique identifier found in the URL of the player's page. It consists of the
+    first 5 letters of the player's last name followed by the first two letters of their first
+    name and two digits to distinguish between otherwise identical IDs (e.g. `"brownse01"`).
 
 * `page`: `curl_cffi.requests.Response`, default `curl_cffi.requests.Response()`
 
@@ -67,9 +66,9 @@ player page. If neither of these parameters are given, an exception is raised.
     The player's relationships with other major-leaguers. The relationships are they keys, and
     the values list the players. These values can be inputs to `get_players`.
 
-* `teams`: `list[tuple[str, str]]`
+* `teams`: `list[str]`
 
-    A list of the teams on which the player appeared. Can be an input to `get_teams`.
+    A list of the IDs of the teams on which the player appeared. Can be an input to `get_teams`.
 
 ## Example
 

@@ -12,7 +12,7 @@ abbreviation `"PHA"`, your input will be interpreted as if it were `"PHA"`.
 
 ```
 >>> br.find_teams("KCA", "1950")
-[('PHA', '1950')]
+['PHA1950']
 ```
 
 This allows for one abbreviation to be given when referring to ranges of years in which multiple
@@ -20,7 +20,7 @@ abbreviations were used.
 
 ```
 >>> br.find_teams("TBR", "2006-2009")
-[('TBD', '2006'), ('TBD', '2007'), ('TBR', '2008'), ('TBR', '2009')]
+['TBD2006', 'TBD2007', 'TBR2008', 'TBR2009']
 ```
 
 In rare cases, this behavior can result in one abbreviation referring to multiple teams. One such
@@ -32,7 +32,7 @@ must resolve to a single team.
 
 ```
 >>> br.find_teams("BAL", "1915")
-[('SLB', '1915'), ('BAL', '1915')]
+['SLB1915', 'BAL1915']
 ```
 
 ## Aliases
@@ -43,6 +43,6 @@ that the abbreviation which appears in a box score's URL will always work with t
 However, the rest of the library does not recognize aliases.
 
 ```
->>> br.Game("NYA", "20170827", "0").name    
+>>> br.Game("NYA201708270").name    
 'August 27, 2017, Seattle Mariners vs New York Yankees'
 ```

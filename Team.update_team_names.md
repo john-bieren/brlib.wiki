@@ -11,7 +11,7 @@ None
 ## Example
 
 ```
->>> t = br.Team("LAA", "2015")
+>>> t = br.Team("LAA2015")
 >>> t.info["Team"]
 0    Los Angeles Angels of Anaheim
 Name: Team, dtype: object

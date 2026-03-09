@@ -1,17 +1,14 @@
-Statistics and information from a team. Can be initialized by specifying `team`, and `season`,
-and the associated page will be loaded automatically. Can also be initialized with a previously
-loaded team page. If neither of these sets of parameters are given, an exception is raised.
+Statistics and information from a team. Can be initialized with a `team_id` argument, or
+with a `page` argument. If neither of these arguments are given, an exception is raised.
 
 ## Parameters
 
-* `team`: `str`, default `""`
+* `team_id`: `str`, default `""`
 
-    The team's abbreviation. Era adjustment is not used, and aliases are not accepted. [Read
-    more about team abbreviation handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling).
-
-* `season`: `str`, default `""`
-
-    The year in which the team played in YYYY format (e.g. `"2022"`).
+    The unique identifier found in the URL of the team's page. It consists of the team's
+    abbreviation and the year in YYYY format (e.g. `"SEA2022"`). Era adjustment
+    is not used, and aliases are not accepted. [Read more about team abbreviation
+    handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling).
 
 * `page`: `curl_cffi.requests.Response`, default `curl_cffi.requests.Response()`
 
@@ -73,7 +70,7 @@ loaded team page. If neither of these sets of parameters are given, an exception
 Load a team:
 
 ```
->>> br.Team("SDP", "2022").name
+>>> br.Team("SDP2022").name
 '2022 San Diego Padres'
 ```
 

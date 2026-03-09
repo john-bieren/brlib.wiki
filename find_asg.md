@@ -1,15 +1,15 @@
-Returns a list of All-Star Game tuples which can be an input to `get_games`.
+Returns a list of All-Star Game IDs which can be an input to `get_games`.
 
 ## Parameters
 
-* `seasons`: `str` or `list[str]`, default `"all"`
+* `seasons`: `str` or `list[str]`, default `"ALL"`
 
-    A year, inclusive range of years (e.g. `"2017-2019"`), `"all"`, or a list of multiple such
+    A year, inclusive range of years (e.g. `"2017-2019"`), `"ALL"`, or a list of multiple such
     inputs which specify the seasons from which to find All-Star Games.
 
 ## Returns
 
-`list[tuple[str, str, str]]`
+`list[str]`
 
 ## Examples
 
@@ -17,12 +17,12 @@ Seasons which did not have All-Star Games are taken into account:
 
 ```
 >>> br.find_asg("2019-2022")
-[('allstar', '2019', '0'), ('allstar', '2021', '0'), ('allstar', '2022', '0')]
+['2019-allstar-game', '2021-allstar-game', '2022-allstar-game']
 ```
 
 Seasons with two All-Star Games are also accounted for:
 
 ```
 >>> br.find_asg("1962")
-[('allstar', '1962', '1'), ('allstar', '1962', '2')]
+['1962-allstar-game-1', '1962-allstar-game-2']
 ```

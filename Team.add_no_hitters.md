@@ -13,7 +13,7 @@ None
 ## Example
 
 ```
->>> t = br.Team("BOS", "1904")
+>>> t = br.Team("BOS1904")
 >>> t.pitching[["Player", "NH", "PG", "CNH"]]
             Player  NH  PG  CNH
 0         Cy Young NaN NaN  NaN

@@ -160,15 +160,10 @@ Descriptive information about the DataFrames produced by brlib
     * Only available on team totals
 * `RISP`
     * Only available on team totals
-* `Team`
 * `Team ID`
     * Missing for All-Star teams
-* `Opponent`
 * `Opponent Team ID`
     * Missing for All-Star teams
-* `Team Score`
-* `Result for Team`
-* `Home/Away`
 * `Game ID`
 
 </details>
@@ -235,15 +230,10 @@ Descriptive information about the DataFrames produced by brlib
 * `NH`: No-Hitters
 * `PG`: Perfect Games
 * `CNH`: Combined No-Hitters
-* `Team`
 * `Team ID`
     * Missing for All-Star teams
-* `Opponent`
 * `Opponent Team ID`
     * Missing for All-Star teams
-* `Team Score`
-* `Result for Team`
-* `Home/Away`
 * `Game ID`
 
 </details>
@@ -287,15 +277,10 @@ Descriptive information about the DataFrames produced by brlib
 * `1B Pick`
 * `2B Pick`
 * `3B Pick`
-* `Team`
 * `Team ID`
     * Missing for All-Star teams
-* `Opponent`
 * `Opponent Team ID`
     * Missing for All-Star teams
-* `Team Score`
-* `Result for Team`
-* `Home/Away`
 * `Game ID`
 
 </details>
@@ -382,7 +367,9 @@ Descriptive information about the DataFrames produced by brlib
 * `Draft Year`
 * `Draft Type`
 * `High Schools`
+    * Semicolon-delimited list
 * `Schools`
+    * Semicolon-delimited list
 * `Debut Date`
     * Incomplete dates are excluded
 * `Debut Game ID`

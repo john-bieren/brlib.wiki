@@ -11,7 +11,7 @@ None
 ## Example
 
 ```
->>> t = br.Team("OAK", "2021")
+>>> t = br.Team("OAK2021")
 >>> t.info["Venue"]
 0    RingCentral Coliseum
 Name: Venue, dtype: object

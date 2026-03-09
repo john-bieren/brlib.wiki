@@ -36,8 +36,8 @@ Find inputs to the `get` functions based on search parameters.
 * [`find_games`](https://github.com/john-bieren/brlib/wiki/find_games)
 * [`find_teams`](https://github.com/john-bieren/brlib/wiki/find_teams)
 * In most cases, the best way to find players of interest is to use the `players` attribute of a
-  `Game` or `Team`. The `all_players` function can also be used, but you must handle filtering of
-  the results and conversion into a valid `get_players` input.
+  `Game` or `Team`. The `all_players` function can also be used, though it does not handle filtering
+  of the results or conversion into a valid `get_players` input.
 
 ### `Set` Classes
 

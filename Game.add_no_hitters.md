@@ -13,26 +13,26 @@ None
 ## Example
 
 ```
->>> g = br.Game("TOR", "20180508", "0")
->>> g.pitching[["Player", "Team", "NH", "PG", "CNH"]]
-           Player               Team  NH  PG  CNH
-0    James Paxton   Seattle Mariners NaN NaN  NaN
-1     Team Totals   Seattle Mariners NaN NaN  NaN
-2  Marcus Stroman  Toronto Blue Jays NaN NaN  NaN
-3       Tim Mayza  Toronto Blue Jays NaN NaN  NaN
-4   Jake Petricka  Toronto Blue Jays NaN NaN  NaN
-5      Aaron Loup  Toronto Blue Jays NaN NaN  NaN
-6     John Axford  Toronto Blue Jays NaN NaN  NaN
-7     Team Totals  Toronto Blue Jays NaN NaN  NaN
+>>> g = br.Game("TOR201805080")
+>>> g.pitching[["Player", "Team ID", "NH", "PG", "CNH"]]
+           Player  Team ID  NH  PG  CNH
+0    James Paxton  SEA2018 NaN NaN  NaN
+1     Team Totals  SEA2018 NaN NaN  NaN
+2  Marcus Stroman  TOR2018 NaN NaN  NaN
+3       Tim Mayza  TOR2018 NaN NaN  NaN
+4   Jake Petricka  TOR2018 NaN NaN  NaN
+5      Aaron Loup  TOR2018 NaN NaN  NaN
+6     John Axford  TOR2018 NaN NaN  NaN
+7     Team Totals  TOR2018 NaN NaN  NaN
 >>> g.add_no_hitters()
->>> g.pitching[["Player", "Team", "NH", "PG", "CNH"]]
-           Player               Team   NH   PG  CNH
-0    James Paxton   Seattle Mariners  1.0  0.0  0.0
-1     Team Totals   Seattle Mariners  1.0  0.0  0.0
-2  Marcus Stroman  Toronto Blue Jays  0.0  0.0  0.0
-3       Tim Mayza  Toronto Blue Jays  0.0  0.0  0.0
-4   Jake Petricka  Toronto Blue Jays  0.0  0.0  0.0
-5      Aaron Loup  Toronto Blue Jays  0.0  0.0  0.0
-6     John Axford  Toronto Blue Jays  0.0  0.0  0.0
-7     Team Totals  Toronto Blue Jays  0.0  0.0  0.0
+>>> g.pitching[["Player", "Team ID", "NH", "PG", "CNH"]]
+           Player  Team ID   NH   PG  CNH
+0    James Paxton  SEA2018  1.0  0.0  0.0
+1     Team Totals  SEA2018  1.0  0.0  0.0
+2  Marcus Stroman  TOR2018  0.0  0.0  0.0
+3       Tim Mayza  TOR2018  0.0  0.0  0.0
+4   Jake Petricka  TOR2018  0.0  0.0  0.0
+5      Aaron Loup  TOR2018  0.0  0.0  0.0
+6     John Axford  TOR2018  0.0  0.0  0.0
+7     Team Totals  TOR2018  0.0  0.0  0.0
 ```

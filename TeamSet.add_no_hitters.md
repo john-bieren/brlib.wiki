@@ -13,8 +13,8 @@ None
 ## Example
 
 ```
->>> t1 = br.Team("BOS", "1917")
->>> t2 = br.Team("PRO", "1883")
+>>> t1 = br.Team("BOS1917")
+>>> t2 = br.Team("PRO1883")
 >>> ts = br.TeamSet([t1, t2])
 >>> ts.pitching[["Player", "NH", "PG", "CNH"]]
                Player  NH  PG  CNH

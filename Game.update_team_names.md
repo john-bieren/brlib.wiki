@@ -11,7 +11,7 @@ None
 ## Example
 
 ```
->>> g = br.Game("FLO", "19940729", "0")
+>>> g = br.Game("FLO199407290")
 >>> g.info[["Away Team", "Home Team"]]
         Away Team        Home Team
 0  Montreal Expos  Florida Marlins
