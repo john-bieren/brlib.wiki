@@ -317,7 +317,7 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See sort</summary>
 
-1. Input order in `GameSet()` (only for `GameSet.batting`)
+1. Input order in `GameSet()` (only for `GameSet.ump_info`)
 2. `Position`: HP -> 1B -> 2B -> 3B -> LF -> RF
 
 </details>
@@ -656,7 +656,7 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See sort</summary>
 
-1. Input order in `PlayerSet()` (only for `PlayerSet.batting`)
+1. Input order in `PlayerSet()` (only for `PlayerSet.fielding`)
 2. `Game Type`: regular season -> postseason
 3. Source order
 
