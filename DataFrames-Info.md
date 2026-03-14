@@ -37,7 +37,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Wins`
 * `Losses`
 * `Ties`
-* `Win%`
+* `W-L%`
 
 </details>
 
@@ -740,6 +740,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Wins`
 * `Losses`
 * `Ties`
+* `W-L%`
 * `Division Finish`
 * `Division`
 * `Postseason Finish`
@@ -757,6 +758,7 @@ Descriptive information about the DataFrames produced by brlib
 * `One-Year Pitching Park Factor`
 * `Pythagorean Wins`
 * `Pythagorean Losses`
+* `Pythagorean W-L%`
 * `Runs`
 * `Runs Allowed`
 * `Team Gold Glove`
