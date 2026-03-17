@@ -3,7 +3,7 @@ Reference](https://www.baseball-reference.com).
 
 ## API Reference
 
-### Data Classes
+### Subject Classes
 
 Collections of statistics and information about their subject.
 
@@ -19,18 +19,9 @@ Collections of statistics and information about their subject.
     * [`Team.update_team_names`](https://github.com/john-bieren/brlib/wiki/Team.update_team_names)
     * [`Team.update_venue_names`](https://github.com/john-bieren/brlib/wiki/Team.update_venue_names)
 
-### `get` Functions
-
-Convert a list of inputs to the constructors of the above classes into a list of instances of the
-classes.
-
-* [`get_games`](https://github.com/john-bieren/brlib/wiki/get_games)
-* [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players)
-* [`get_teams`](https://github.com/john-bieren/brlib/wiki/get_teams)
-
 ### `find` Functions
 
-Find inputs to the `get` functions based on search parameters.
+Find the list of subject IDs satisfying a set of search parameters.
 
 * [`find_asg`](https://github.com/john-bieren/brlib/wiki/find_asg)
 * [`find_games`](https://github.com/john-bieren/brlib/wiki/find_games)
@@ -38,6 +29,14 @@ Find inputs to the `get` functions based on search parameters.
 * In most cases, the best way to find players of interest is to use the `players` attribute of a
   `Game` or `Team`. The `all_players` function can also be used, though it does not handle filtering
   of the results or conversion into a valid `get_players` input.
+
+### `get` Functions
+
+Convert a list of subject IDs into a list of instances of the corresponding class.
+
+* [`get_games`](https://github.com/john-bieren/brlib/wiki/get_games)
+* [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players)
+* [`get_teams`](https://github.com/john-bieren/brlib/wiki/get_teams)
 
 ### `Set` Classes
 
