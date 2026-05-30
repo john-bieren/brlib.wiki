@@ -34,9 +34,15 @@ The aggregated contents of multiple `Player` objects.
     Contains the players' fielding stats. [See DataFrame
     info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerfielding-and-playersetfielding)
 
+* `salaries`: `pandas.DataFrame`
+
+    Contains the players' salary information. [See DataFrame
+    info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playersalaries-and-playersetsalaries)
+
 * `teams`: `list[tuple[str, str]]`
 
-    A list of the teams on which the players appeared. Can be an input to `get_teams`.
+    A list of the teams on which the players appeared. Can be an input to
+    [`get_teams`](https://github.com/john-bieren/brlib/wiki/get_teams).
 
 ## Examples
 
@@ -49,7 +55,7 @@ Aggregate a list of `Player` objects:
 PlayerSet(Player(lewisky01), Player(sanchsi01))
 ```
 
-Directly pass `get_players` results:
+Directly pass [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players) results:
 
 ```
 >>> pl = br.get_players(["lewisky01", "sanchsi01"])

@@ -1,17 +1,18 @@
-Returns a list of game IDs which can be an input to `get_games`.
+Returns a list of game IDs, which can be an input to
+[`get_games`](https://github.com/john-bieren/brlib/wiki/get_games).
 
 ## Parameters
 
 * `teams`: `str` or `list[str]`, default `"ALL"`
 
-    A team abbreviation (e.g. `"SEA"`), `"ALL"`, or a list of team abbreviations to specify
+    A team abbreviation (e.g., `"SEA"`), `"ALL"`, or a list of team abbreviations to specify
     which teams' games should be found. Abbreviations are subject to era adjustment, and aliases
     are not accepted. [Read more about team abbreviation
     handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling).
 
 * `seasons`: `str` or `list[str]`, default `"ALL"`
 
-    A year, inclusive range of years (e.g. `"2017-2019"`), `"ALL"`, or a list of multiple such
+    A year, inclusive range of years (e.g., `"2017-2019"`), `"ALL"`, or a list of multiple such
     inputs which specify the seasons from which to find games.
 
 * `opponents`: `str` or `list[str]`, default `"ALL"`
@@ -21,8 +22,8 @@ Returns a list of game IDs which can be an input to `get_games`.
 
 * `dates`: `str` or `list[str]`, default `"ALL"`
 
-    A string representing a date in MMDD format as a number (e.g. `"1005"` or `"704"`), an
-    inclusive range of such numbers (e.g. `"927-1002"`), `"ALL"`, or a list of multiple such
+    A string representing a date in MMDD format as a number (e.g., `"1005"` or `"704"`), an
+    inclusive range of such numbers (e.g., `"927-1002"`), `"ALL"`, or a list of multiple such
     inputs which specify the dates from which games should be found.
 
 * `home_away`: `str`, default `"ALL"`

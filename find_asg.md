@@ -1,10 +1,11 @@
-Returns a list of All-Star Game IDs which can be an input to `get_games`.
+Returns a list of All-Star Game IDs which can be an input to
+[`get_games`](https://github.com/john-bieren/brlib/wiki/get_games).
 
 ## Parameters
 
 * `seasons`: `str` or `list[str]`, default `"ALL"`
 
-    A year, inclusive range of years (e.g. `"2017-2019"`), `"ALL"`, or a list of multiple such
+    A year, inclusive range of years (e.g., `"2017-2019"`), `"ALL"`, or a list of multiple such
     inputs which specify the seasons from which to find All-Star Games.
 
 ## Returns

@@ -1,4 +1,4 @@
-Standardizes venue name such that venues are identified by one name.
+Standardizes the venue name such that venues are identified by one name.
 
 ## Parameters
 

@@ -1,5 +1,5 @@
-Standardizes team name in `Player.info["Draft Team"]` such that teams are identified by one
-name, excluding relocations.
+Standardizes the team name in `Player.info["Draft Team"]` such that teams are identified by
+one name, excluding relocations. `Player.salaries["Team"]` is not updated.
 
 ## Parameters
 

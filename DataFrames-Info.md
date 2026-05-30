@@ -13,7 +13,7 @@ Descriptive information about the DataFrames produced by brlib
 <summary>See columns</summary>
 
 * `Player ID`
-* `Name`
+* `Player`
 * `Career Start`
 * `Career End`
 * `Active`
@@ -64,7 +64,9 @@ Descriptive information about the DataFrames produced by brlib
 * `Away Score`
 * `Home Score`
 * `Winning Team`
+* `Winning Team ID`
 * `Losing Team`
+* `Losing Team ID`
 * `Date`
 * `Day of Week`
 * `Start Time`
@@ -227,9 +229,12 @@ Descriptive information about the DataFrames produced by brlib
 * `WP`
 * `HBP`
 * `IBB`
-* `NH`: No-Hitters
-* `PG`: Perfect Games
-* `CNH`: Combined No-Hitters
+* `NH`
+    * i.e., No-Hitters
+* `PG`
+    * i.e., Perfect Games
+* `CNH`
+    * i.e., Combined No-Hitters
 * `Team ID`
     * Missing for All-Star teams
 * `Opponent Team ID`
@@ -263,7 +268,8 @@ Descriptive information about the DataFrames produced by brlib
 * `E`
 * `DP`
 * `TP`
-* `OFA`: Outfield Assists
+* `OFA`
+    * i.e., Outfield Assists
 * `PB`
 * `SB`
 * `CS`
@@ -325,9 +331,9 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns</summary>
 
-* `Game ID`
-* `Position`
 * `Umpire`
+* `Position`
+* `Game ID`
 
 </details>
 
@@ -362,6 +368,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Death State/Province`
 * `Death Country`
 * `Draft Team`
+* `Draft Team ID`
 * `Draft Round`
 * `Draft Pick`
 * `Draft Year`
@@ -388,7 +395,6 @@ Descriptive information about the DataFrames produced by brlib
 * `Full Name`
 * `bWAR`
 * `Years Played`
-* `Minimum Career Earnings`
 * `Teams Played For`
 * `Most Teams in a Year`
 
@@ -519,7 +525,6 @@ Descriptive information about the DataFrames produced by brlib
 * `RS%`
 * `SB%`
 * `XBT%`
-* `Salary`
 * `AS`
     * Career totals not calculated, can be found in `bling`
 * `GG`
@@ -625,7 +630,6 @@ Descriptive information about the DataFrames produced by brlib
 * `WPA`
 * `cWPA`
 * `RE24`
-* `Salary`
 * `AS`
     * Career totals not calculated, can be found in `bling`
 * `GG`
@@ -642,11 +646,14 @@ Descriptive information about the DataFrames produced by brlib
     * Career totals not calculated, can be found in `bling`
 * `WS MVP`
     * Career totals not calculated, can be found in `bling`
-* `NH`: No-Hitters
+* `NH`
+    * i.e., No-Hitters
     * Missing on league career totals and 162 game avg
-* `PG`: Perfect Games
+* `PG`
+    * i.e., Perfect Games
     * Missing on league career totals and 162 game avg
-* `CNH`: Combined No-Hitters
+* `CNH`
+    * i.e., Combined No-Hitters
     * Missing on league career totals and 162 game avg
 
 </details>
@@ -702,7 +709,6 @@ Descriptive information about the DataFrames produced by brlib
 * `CS%`
 * `lgCS%`
 * `Pick`
-* `Salary`
 * `AS`
     * Career totals not calculated, can be found in `bling`
 * `GG`
@@ -719,6 +725,31 @@ Descriptive information about the DataFrames produced by brlib
     * Career totals not calculated, can be found in `bling`
 * `WS MVP`
     * Career totals not calculated, can be found in `bling`
+
+</details>
+
+### `Player.salaries` and `PlayerSet.salaries`
+
+<details>
+<summary>See sort</summary>
+
+1. Input order in `PlayerSet()` (only for `PlayerSet.salaries`)
+2. Source order
+
+</details>
+
+<details>
+<summary>See columns</summary>
+
+* `Player`
+* `Player ID`
+* `Year`
+* `Age`
+* `Team`
+* `Salary`
+* `Service Time`
+* `Sources`
+* `Notes/Other Sources`
 
 </details>
 
@@ -745,11 +776,13 @@ Descriptive information about the DataFrames produced by brlib
 * `Division`
 * `Postseason Finish`
 * `Managers`
+    * Semicolon-delimited list
 * `President`
 * `General Manager`
 * `Farm Director`
 * `Scouting Director`
-* `Venue`
+* `Venues`
+    * Semicolon-delimited list
 * `Attendance`
 * `Attendance Rank`
 * `Multi-Year Batting Park Factor`
@@ -919,9 +952,12 @@ Descriptive information about the DataFrames produced by brlib
 * `ROY Finish`
 * `LCS MVP`
 * `WS MVP`
-* `NH`: No-Hitters
-* `PG`: Perfect Games
-* `CNH`: Combined No-Hitters
+* `NH`
+    * i.e., No-Hitters
+* `PG`
+    * i.e., Perfect Games
+* `CNH`
+    * i.e., Combined No-Hitters
 
 </details>
 

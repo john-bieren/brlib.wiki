@@ -1,12 +1,12 @@
 Statistics and information from a team. Can be initialized with a `team_id` argument, or
-with a `page` argument. If neither of these arguments are given, an exception is raised.
+with a `page` argument. If neither of these arguments is given, an exception is raised.
 
 ## Parameters
 
 * `team_id`: `str`, default `""`
 
     The unique identifier found in the URL of the team's page. It consists of the team's
-    abbreviation and the year in YYYY format (e.g. `"SEA2022"`). Era adjustment
+    abbreviation and the year in YYYY format (e.g., `"SEA2022"`). Era adjustment
     is not used, and aliases are not accepted. [Read more about team abbreviation
     handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling).
 
@@ -27,19 +27,19 @@ with a `page` argument. If neither of these arguments are given, an exception is
 
 * `update_venue_names`: `bool` or `None`, default `None`
 
-    Whether to standardize venue name such that venues are identified by one name. If no value
-    is passed, the value of `options.update_venue_names` is used.
+    Whether to standardize the venue name such that venues are identified by one name. If no
+    value is passed, the value of `options.update_venue_names` is used.
 
 ## Attributes
 
 * `id`: `str`
 
-    The unique identifier for the team made up of its abbreviation and season (e.g.
+    The unique identifier for the team made up of its abbreviation and season (e.g.,
     `"SEA2017"`).
 
 * `name`: `str`
 
-    The team's name (e.g. `"2017 Seattle Mariners"`).
+    The team's name (e.g., `"2017 Seattle Mariners"`).
 
 * `info`: `pandas.DataFrame`
 
@@ -63,7 +63,8 @@ with a `page` argument. If neither of these arguments are given, an exception is
 
 * `players`: `list[str]`
 
-    A list of the players who played for the team. Can be an input to `get_players`.
+    A list of the players who played for the team. Can be an input to
+    [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players).
 
 ## Example
 

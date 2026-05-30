@@ -1,11 +1,11 @@
 Statistics and information from a game. Can be initialized with a `game_id` argument, or
-with a `page` argument. If neither of these arguments are given, an exception is raised.
+with a `page` argument. If neither of these arguments is given, an exception is raised.
 
 ## Parameters
 
 * `game_id`: `str`, default `""`
 
-    The unique identifier found in the URL of the game's page (e.g.
+    The unique identifier found in the URL of the game's page (e.g.,
     `"SEA201704160"` or `"2001-allstar-game"`). [Read more about game ID
     structure](https://github.com/john-bieren/brlib/wiki/Game-ID-Structure).
 
@@ -26,18 +26,18 @@ with a `page` argument. If neither of these arguments are given, an exception is
 
 * `update_venue_names`: `bool` or `None`, default `None`
 
-    Whether to standardize venue name such that venues are identified by one name. If no value
-    is passed, the value of `options.update_venue_names` is used.
+    Whether to standardize the venue name such that venues are identified by one name. If no
+    value is passed, the value of `options.update_venue_names` is used.
 
 ## Attributes
 
 * `id`: `str`
 
-    The unique identifier for the game used in the URL (e.g. "SEA201805020").
+    The unique identifier for the game used in the URL (e.g., "SEA201805020").
 
 * `name`: `str`
 
-    The unique, pretty name of the game (e.g. "May 2, 2018, Oakland Athletics vs Seattle
+    The unique, pretty name of the game (e.g., "May 2, 2018, Oakland Athletics vs Seattle
     Mariners").
 
 * `info`: `pandas.DataFrame`
@@ -78,11 +78,13 @@ with a `page` argument. If neither of these arguments are given, an exception is
 
 * `players`: `list[str]`
 
-    A list of the IDs of the players who appeared in the game. Can be an input to `get_players`.
+    A list of the IDs of the players who appeared in the game. Can be an input to
+    [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players).
 
 * `teams`: `list[str]`
 
-    A list of the IDs of the teams involved in the game. Can be an input to `get_teams`.
+    A list of the IDs of the teams involved in the game. Can be an input to
+    [`get_teams`](https://github.com/john-bieren/brlib/wiki/get_teams).
 
 ## Examples
 

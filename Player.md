@@ -1,5 +1,5 @@
 Statistics and information from a player. Can be initialized with a `player_id` argument, or
-with a `page` argument. If neither of these arguments are given, an exception is raised.
+with a `page` argument. If neither of these arguments is given, an exception is raised.
 
 ## Parameters
 
@@ -7,7 +7,7 @@ with a `page` argument. If neither of these arguments are given, an exception is
 
     The unique identifier found in the URL of the player's page. It consists of the
     first 5 letters of the player's last name followed by the first two letters of their first
-    name and two digits to distinguish between otherwise identical IDs (e.g. `"brownse01"`).
+    name and two digits to distinguish between otherwise identical IDs (e.g., `"brownse01"`).
 
 * `page`: `curl_cffi.requests.Response`, default `curl_cffi.requests.Response()`
 
@@ -21,19 +21,19 @@ with a `page` argument. If neither of these arguments are given, an exception is
 
 * `update_team_names`: `bool` or `None`, default `None`
 
-    Whether to standardize team name in `Player.info["Draft Team"]` such that teams are
+    Whether to standardize the team name in `Player.info["Draft Team"]` such that teams are
     identified by one name, excluding relocations. If no value is passed, the value of
-    `options.update_team_names` is used.
+    `options.update_team_names` is used. `Player.salaries["Team"]` is not updated.
 
 ## Attributes
 
 * `id`: `str`
 
-    The unique identifier for the player used in the URL (e.g. `"vogelda01"`).
+    The unique identifier for the player used in the URL (e.g., `"vogelda01"`).
 
 * `name`: `str`
 
-    The player's name (e.g. `"Daniel Vogelbach"`).
+    The player's name (e.g., `"Daniel Vogelbach"`).
 
 * `info`: `pandas.DataFrame`
 
@@ -61,14 +61,21 @@ with a `page` argument. If neither of these arguments are given, an exception is
     Contains the player's fielding stats from the standard fielding table. [See DataFrame
     info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerfielding-and-playersetfielding)
 
+* `salaries`: `pandas.DataFrame`
+
+    Contains the player's salary information from the salaries table. [See DataFrame
+    info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playersalaries-and-playersetsalaries)
+
 * `relatives`: `dict[str: list[str]]`
 
-    The player's relationships with other major-leaguers. The relationships are they keys, and
-    the values list the players. These values can be inputs to `get_players`.
+    The player's relationships with other major-leaguers. The keys are relationships, and
+    the values list the relatives' player IDs. These values can be inputs to
+    [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players).
 
 * `teams`: `list[str]`
 
-    A list of the IDs of the teams on which the player appeared. Can be an input to `get_teams`.
+    A list of the IDs of the teams on which the player appeared. Can be an input to
+    [`get_teams`](https://github.com/john-bieren/brlib/wiki/get_teams).
 
 ## Example
 

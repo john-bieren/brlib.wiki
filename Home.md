@@ -65,7 +65,7 @@ larger samples.
 * [`options.clear_preferences`](https://github.com/john-bieren/brlib/wiki/options.clear_preferences)
 * [`options.set_preference`](https://github.com/john-bieren/brlib/wiki/options.set_preference)
 
-### Other
+### More Info
 
 * [DataFrames Info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info)
 * [Game ID Structure](https://github.com/john-bieren/brlib/wiki/Game-ID-Structure)
