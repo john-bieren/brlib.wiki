@@ -69,4 +69,5 @@ larger samples.
 
 * [DataFrames Info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info)
 * [Game ID Structure](https://github.com/john-bieren/brlib/wiki/Game-ID-Structure)
+* [Known Issues](https://github.com/john-bieren/brlib/wiki/Known-Issues)
 * [Team Abbreviation Handling](https://github.com/john-bieren/brlib/wiki/Team-Abbreviation-Handling)
