@@ -43,6 +43,6 @@ that the abbreviation which appears in a box score's URL will always work with t
 However, the rest of the library does not recognize aliases.
 
 ```
->>> br.Game("NYA201708270").name    
+>>> br.Game("NYA201708270").name
 'August 27, 2017, Seattle Mariners vs New York Yankees'
 ```

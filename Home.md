@@ -3,7 +3,7 @@ Reference](https://www.baseball-reference.com).
 
 ## API Reference
 
-### Subject Classes
+### Core Classes
 
 Collections of statistics and information about their subject.
 
@@ -38,7 +38,7 @@ Convert a list of subject IDs into a list of instances of the corresponding clas
 * [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players)
 * [`get_teams`](https://github.com/john-bieren/brlib/wiki/get_teams)
 
-### `Set` Classes
+### Collection Classes
 
 Aggregate the contents of multiple data class objects into a single object for easy analysis of
 larger samples.

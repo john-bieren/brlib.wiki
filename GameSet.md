@@ -68,7 +68,7 @@ GameSet(Game('SEA201809300'), Game('SEA201909290'))
 Directly pass [`get_games`](https://github.com/john-bieren/brlib/wiki/get_games) results:
 
 ```
->>> gl = br.get_games([("SEA201809300"), ("SEA201909290")])
+>>> gl = br.get_games(["SEA201809300", "SEA201909290"])
 >>> br.GameSet(gl)
 GameSet(Game('SEA201809300'), Game('SEA201909290'))
 ```

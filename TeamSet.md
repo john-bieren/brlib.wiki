@@ -52,7 +52,7 @@ TeamSet(Team('SEP1969'), Team('MLA1901'))
 Directly pass [`get_teams`](https://github.com/john-bieren/brlib/wiki/get_teams) results:
 
 ```
->>> tl = br.get_teams([("SEP1969"), ("MLA1901")])
+>>> tl = br.get_teams(["SEP1969", "MLA1901"])
 >>> br.TeamSet(tl)
 TeamSet(Team('SEP1969'), Team('MLA1901'))
 ```

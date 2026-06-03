@@ -16,7 +16,7 @@ None
 >>> g1 = br.Game("SEA201208150")
 >>> g2 = br.Game("SEA201206080")
 >>> gs = br.GameSet([g1, g2])
-    >>> gs.pitching[["Player", "Team ID", "NH", "PG", "CNH"]]
+>>> gs.pitching[["Player", "Team ID", "NH", "PG", "CNH"]]
                Player  Team ID  NH  PG  CNH
 0   Jeremy Hellickson  TBR2012 NaN NaN  NaN
 1     Kyle Farnsworth  TBR2012 NaN NaN  NaN

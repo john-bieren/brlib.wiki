@@ -1,4 +1,5 @@
-Indicates whether you can connect to Baseball Reference. Suppresses and prints any exceptions.
+Indicates whether you can connect to Baseball Reference. Raised exceptions are caught and
+printed.
 
 ## Parameters
 

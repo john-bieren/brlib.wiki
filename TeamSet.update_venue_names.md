@@ -17,10 +17,10 @@ None
 >>> ts.info["Venues"]
 0    Connie Mack Stadium
 1              AT&T Park
-Name: Venue, dtype: object
+Name: Venues, dtype: object
 >>> ts.update_venue_names()
 >>> ts.info["Venues"]
 0     Shibe Park
 1    Oracle Park
-Name: Venue, dtype: object
+Name: Venues, dtype: object
 ```
