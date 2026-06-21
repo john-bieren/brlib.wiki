@@ -15,9 +15,9 @@ None
 >>> p = br.Player("beckejo02")
 >>> p.info["Draft Team"]
 0    Florida Marlins
-Name: Draft Team, dtype: object
+Name: Draft Team, dtype: string
 >>> p.update_team_names()
 >>> p.info["Draft Team"]
 0    Miami Marlins
-Name: Draft Team, dtype: object
+Name: Draft Team, dtype: string
 ```

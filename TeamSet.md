@@ -13,6 +13,11 @@ The aggregated contents of multiple `Team` objects.
     Contains information about the teams, their results, and their personnel. [See DataFrame
     info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teaminfo-and-teamsetinfo)
 
+* `bling`: `pandas.DataFrame`
+
+    Contains the teams' accolades and those of their players. [See DataFrame
+    info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teambling-and-teamsetbling)
+
 * `batting`: `pandas.DataFrame`
 
     Contains the teams' batting and baserunning stats. [See DataFrame

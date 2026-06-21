@@ -3,85 +3,105 @@ Descriptive information about the DataFrames produced by brlib
 ### `all_players`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. `Player ID`: alphabetical
 
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player ID`
-* `Player`
-* `Career Start`
-* `Career End`
-* `Active`
+* `Player`: `string`
+* `Career Start`: `Int64`
+* `Career End`: `Int64`
+* `Active`: `boolean`
+* `Player ID`: `string`
 
 </details>
 
 ### `GameSet.records` and `TeamSet.records`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. `Franchise`: alphabetical
 
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Franchise`
-* `Games`
-* `Wins`
-* `Losses`
-* `Ties`
-* `W-L%`
+* `Franchise`: `string`
+* `Games`: `Int64`
+* `Wins`: `Int64`
+* `Losses`: `Int64`
+* `Ties`: `Int64`
+* `W-L%`: `Float64`
+
+</details>
+
+### `Game.linescore`
+
+<details>
+<summary>See sort order</summary>
+
+1. `Team`: away -> home
+
+</details>
+
+<details>
+<summary>See columns and dtypes</summary>
+
+* `Team`: `string`
+* Innings (e.g., `9`): `Int64`
+* `R`: `Int64`
+* `H`: `Int64`
+* `E`: `Int64`
 
 </details>
 
 ### `Game.info` and `GameSet.info`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `GameSet()` (only for `GameSet.info`)
 
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Game`
-* `Game ID`
-* `Away Team`
-* `Away Team ID`
+* `Game ID`: `string`
+* `Game`: `string`
+* `Away Team`: `string`
+* `Home Team`: `string`
+* `Away Score`: `Int64`
+* `Home Score`: `Int64`
+* `Winning Team`: `string`
+* `Losing Team`: `string`
+* `Date`: `string`
+* `Day of Week`: `string`
+* `Start Time`: `string`
+* `Attendance`: `Int64`
+* `Venue`: `string`
+* `Duration`: `Int64`
+* `Surface`: `string`
+* `Innings`: `Int64`
+* `Field Condition`: `string`
+* `Temperature`: `Int64`
+* `Wind Speed`: `Int64`
+* `Wind Direction`: `string`
+* `Weather`: `string`
+* `Precipitation`: `string`
+* `Game Type`: `string`
+* `Away Team ID`: `string`
     * Missing for All-Star teams
-* `Home Team`
-* `Home Team ID`
+* `Home Team ID`: `string`
     * Missing for All-Star teams
-* `Away Score`
-* `Home Score`
-* `Winning Team`
-* `Winning Team ID`
-* `Losing Team`
-* `Losing Team ID`
-* `Date`
-* `Day of Week`
-* `Start Time`
-* `Attendance`
-* `Venue`
-* `Duration`
-* `Surface`
-* `Innings`
-* `Field Condition`
-* `Temperature`
-* `Wind Speed`
-* `Wind Direction`
-* `Weather`
-* `Precipitation`
-* `Game Type`
+* `Winning Team ID`: `string`
+* `Losing Team ID`: `string`
 
 </details>
 
@@ -94,7 +114,7 @@ Descriptive information about the DataFrames produced by brlib
   their first row, and their second row is omitted
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `GameSet()` (only for `GameSet.batting`)
 2. `Home/Away`: away -> home
@@ -103,77 +123,80 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Position`
-* `AB`
-* `R`
-* `H`
-* `RBI`
-* `BB`
-* `SO`
-* `PA`
-* `BA`
+* `Game`: `string`
+* `Player`: `string`
+* `Position`: `string`
+* `AB`: `Int64`
+* `R`: `Int64`
+* `H`: `Int64`
+* `RBI`: `Int64`
+* `BB`: `Int64`
+* `SO`: `Int64`
+* `PA`: `Int64`
+* `BA`: `Float64`
     * For team totals, this is the team's BA in the game
     * For players, this is their BA in games of the same type, as of the conclusion of the game
-* `OBP`
+* `OBP`: `Float64`
     * For team totals, this is the team's OBP in the game
     * For players, this is their OBP in games of the same type, as of the conclusion of the game
-* `SLG`
+* `SLG`: `Float64`
     * For team totals, this is the team's SLG in the game
     * For players, this is their SLG in games of the same type, as of the conclusion of the game
-* `OPS`
+* `OPS`: `Float64`
     * For team totals, this is the team's OPS in the game
     * For players, this is their OPS in games of the same type, as of the conclusion of the game
-* `Pit`
-* `Str`
-* `WPA`
-* `aLI`
-* `WPA+`
-* `WPA-`
-* `cWPA`
-* `acLI`
-* `RE24`
-* `2B`
-* `3B`
-* `HR`
-* `TB`
-* `SF`
-* `SH`
-* `HBP`
-* `GDP`
-* `IBB`
-* `SB`
-* `CS`
-* `Pick`
-* `2B SB`
-* `3B SB`
-* `HP SB`
-* `2B CS`
-* `3B CS`
-* `HP CS`
-* `1B Pick`
-* `2B Pick`
-* `3B Pick`
-* `2-Out RBI`
-* `LOB`
-    * Only available on team totals
-* `RISP`
-    * Only available on team totals
-* `Team ID`
+* `Pit`: `Int64`
+* `Str`: `Int64`
+* `WPA`: `Float64`
+* `aLI`: `Float64`
+* `WPA+`: `Float64`
+* `WPA-`: `Float64`
+* `cWPA`: `Float64`
+* `acLI`: `Float64`
+* `RE24`: `Float64`
+* `2B`: `Int64`
+* `3B`: `Int64`
+* `HR`: `Int64`
+* `TB`: `Int64`
+* `SF`: `Int64`
+* `SH`: `Int64`
+* `HBP`: `Int64`
+* `GDP`: `Int64`
+* `IBB`: `Int64`
+* `SB`: `Int64`
+* `CS`: `Int64`
+* `Pick`: `Int64`
+* `2B SB`: `Int64`
+* `3B SB`: `Int64`
+* `HP SB`: `Int64`
+* `2B CS`: `Int64`
+* `3B CS`: `Int64`
+* `HP CS`: `Int64`
+* `1B Pick`: `Int64`
+* `2B Pick`: `Int64`
+* `3B Pick`: `Int64`
+* `2-Out RBI`: `Int64`
+* `LOB`: `Int64`
+    * Only available as team totals
+* `RISP`: `string`
+    * Only available as team totals
+* `Team`: `string`
+* `Opponent`: `string`
+* `Game ID`: `string`
+* `Player ID`: `string`
+* `Team ID`: `string`
     * Missing for All-Star teams
-* `Opponent Team ID`
+* `Opponent Team ID`: `string`
     * Missing for All-Star teams
-* `Game ID`
 
 </details>
 
 ### `Game.pitching` and `GameSet.pitching`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `GameSet()` (only for `GameSet.pitching`)
 2. `Home/Away`: away -> home
@@ -182,64 +205,67 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Position`
-* `IP`
-* `H`
-* `R`
-* `ER`
+* `Game`: `string`
+* `Player`: `string`
+* `Position`: `string`
+* `IP`: `Float64`
+* `H`: `Int64`
+* `R`: `Int64`
+* `ER`: `Int64`
     * Team totals missing in All-Star Games
-* `BB`
-* `SO`
-* `HR`
-* `ERA`
+* `BB`: `Int64`
+* `SO`: `Int64`
+* `HR`: `Int64`
+* `ERA`: `Float64`
     * For team totals, this is the team's ERA in the game
     * For players, this is their ERA in games of the same type, as of the conclusion of the game
-* `BF`
-* `Pit`
-* `Str`
-* `Ctct`
-* `StS`
-* `StL`
-* `GB`
-* `FB`
-* `LD`
-* `Unk`
-* `GSc`
-* `IR`
-* `IS`
-* `WPA`
-* `aLI`
-* `cWPA`
-* `acLI`
-* `RE24`
-* `W`
-* `L`
-* `GS`
-* `GF`
-* `CG`
-* `SHO`
-* `SV`
-* `BS`
-* `Holds`
-* `Balks`
-* `WP`
-* `HBP`
-* `IBB`
-* `NH`
+* `BF`: `Int64`
+* `Pit`: `Int64`
+* `Str`: `Int64`
+* `Ctct`: `Int64`
+* `StS`: `Int64`
+* `StL`: `Int64`
+* `GB`: `Int64`
+* `FB`: `Int64`
+* `LD`: `Int64`
+* `Unk`: `Int64`
+* `GSc`: `Int64`
+* `IR`: `Int64`
+* `IS`: `Int64`
+* `WPA`: `Float64`
+* `aLI`: `Float64`
+* `cWPA`: `Float64`
+* `acLI`: `Float64`
+* `RE24`: `Float64`
+* `W`: `Int64`
+* `L`: `Int64`
+* `GS`: `Int64`
+* `GF`: `Int64`
+* `CG`: `Int64`
+* `SHO`: `Int64`
+* `SV`: `Int64`
+* `BS`: `Int64`
+* `Holds`: `Int64`
+* `Balks`: `Int64`
+* `WP`: `Int64`
+* `HBP`: `Int64`
+* `IBB`: `Int64`
+* `NH`: `Int64`
     * i.e., No-Hitters
-* `PG`
+* `PG`: `Int64`
     * i.e., Perfect Games
-* `CNH`
+* `CNH`: `Int64`
     * i.e., Combined No-Hitters
-* `Team ID`
+* `Team`: `string`
+* `Opponent`: `string`
+* `Game ID`: `string`
+* `Player ID`: `string`
+* `Team ID`: `string`
     * Missing for All-Star teams
-* `Opponent Team ID`
+* `Opponent Team ID`: `string`
     * Missing for All-Star teams
-* `Game ID`
 
 </details>
 
@@ -249,7 +275,7 @@ Descriptive information about the DataFrames produced by brlib
   their first row, and their second row is omitted
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `GameSet()` (only for `GameSet.fielding`)
 2. `Home/Away`: away -> home
@@ -258,43 +284,46 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Position`
-* `PO`
-* `A`
-* `E`
-* `DP`
-* `TP`
-* `OFA`
+* `Game`: `string`
+* `Player`: `string`
+* `Position`: `string`
+* `PO`: `Int64`
+* `A`: `Int64`
+* `E`: `Int64`
+* `DP`: `Int64`
+* `TP`: `Int64`
+* `OFA`: `Int64`
     * i.e., Outfield Assists
-* `PB`
-* `SB`
-* `CS`
-* `Pick`
-* `2B SB`
-* `3B SB`
-* `HP SB`
-* `2B CS`
-* `3B CS`
-* `HP CS`
-* `1B Pick`
-* `2B Pick`
-* `3B Pick`
-* `Team ID`
+* `PB`: `Int64`
+* `SB`: `Int64`
+* `CS`: `Int64`
+* `Pick`: `Int64`
+* `2B SB`: `Int64`
+* `3B SB`: `Int64`
+* `HP SB`: `Int64`
+* `2B CS`: `Int64`
+* `3B CS`: `Int64`
+* `HP CS`: `Int64`
+* `1B Pick`: `Int64`
+* `2B Pick`: `Int64`
+* `3B Pick`: `Int64`
+* `Team`: `string`
+* `Opponent`: `string`
+* `Game ID`: `string`
+* `Player ID`: `string`
+* `Team ID`: `string`
     * Missing for All-Star teams
-* `Opponent Team ID`
+* `Opponent Team ID`: `string`
     * Missing for All-Star teams
-* `Game ID`
 
 </details>
 
 ### `Game.team_info` and `GameSet.team_info`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `GameSet()` (only for `GameSet.team_info`)
 2. `Team ID`: alphabetic
@@ -302,26 +331,27 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Team`
-* `Team ID`
-    * Missing for All-Star teams
-* `Score`
-* `Record`
+* `Game`: `string`
+* `Team`: `string`
+* `Score`: `Int64`
+* `Record`: `string`
     * As of the conclusion of the game
-* `Previous Game ID`
-* `Next Game ID`
-* `Result`
-* `Home/Away`
-* `Game ID`
+* `Result`: `string`
+* `Home/Away`: `string`
+* `Game ID`: `string`
+* `Team ID`: `string`
+    * Missing for All-Star teams
+* `Previous Game ID`: `string`
+* `Next Game ID`: `string`
 
 </details>
 
 ### `Game.ump_info` and `GameSet.ump_info`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `GameSet()` (only for `GameSet.ump_info`)
 2. `Position`: HP -> 1B -> 2B -> 3B -> LF -> RF
@@ -329,120 +359,126 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Umpire`
-* `Position`
-* `Game ID`
+* `Game`: `string`
+* `Umpire`: `string`
+* `Position`: `string`
+* `Game ID`: `string`
 
 </details>
 
 ### `Player.info` and `PlayerSet.info`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.info`)
 
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Batting Hand`
-* `Throwing Hand`
-* `Height (in.)`
-* `Weight (lbs.)`
-* `Birth Date`
+* `Player ID`: `string`
+* `Player`: `string`
+* `Batting Hand`: `string`
+* `Throwing Hand`: `string`
+* `Height (in.)`: `Int64`
+* `Weight (lbs.)`: `Int64`
+* `Birth Date`: `string`
     * Incomplete dates are excluded
-* `Birth City`
-* `Birth State/Province`
-* `Birth Country`
-* `Death Date`
+* `Birth City`: `string`
+* `Birth State/Province`: `string`
+* `Birth Country`: `string`
+* `Death Date`: `string`
     * Incomplete dates are excluded
-* `Age At Death`
-* `Age At Death (Days)`
-* `Death City`
-* `Death State/Province`
-* `Death Country`
-* `Draft Team`
-* `Draft Team ID`
-* `Draft Round`
-* `Draft Pick`
-* `Draft Year`
-* `Draft Type`
-* `High Schools`
+* `Age At Death`: `string`
+* `Age At Death (Days)`: `Int64`
+* `Death City`: `string`
+* `Death State/Province`: `string`
+* `Death Country`: `string`
+* `Draft Team`: `string`
+* `Draft Round`: `Int64`
+* `Draft Pick`: `Int64`
+* `Draft Year`: `Int64`
+* `Draft Type`: `string`
+* `High Schools`: `string`
     * Semicolon-delimited list
-* `Schools`
+* `Schools`: `string`
     * Semicolon-delimited list
-* `Debut Date`
+* `Debut`: `string`
     * Incomplete dates are excluded
-* `Debut Game ID`
-* `Debut Age`
-* `Debut Age (Days)`
-* `Debut Rank`
-* `Last Game`
+* `Debut Age`: `string`
+* `Debut Age (Days)`: `Int64`
+* `Debut Rank`: `Int64`
+* `Last Game`: `string`
     * Incomplete dates are excluded
-* `Last Game ID`
-* `Last Game Age`
-* `Last Game Age (Days)`
-* `HOF Year`
-* `HOF Type`
-* `HOF%`
-* `Exceeded Rookie Limits`
-* `Full Name`
-* `bWAR`
-* `Years Played`
-* `Teams Played For`
-* `Most Teams in a Year`
+* `Last Game Age`: `string`
+* `Last Game Age (Days)`: `Int64`
+* `HOF Year`: `Int64`
+* `HOF Type`: `string`
+* `HOF%`: `Float64`
+* `Exceeded Rookie Limits`: `Int64`
+* `Full Name`: `string`
+* `bWAR`: `Float64`
+* `Years Played`: `Int64`
+* `Teams Played For`: `Int64`
+* `Most Teams in a Year`: `Int64`
+* `Draft Team ID`: `string`
+* `Debut Game ID`: `string`
+* `Last Game ID`: `string`
 
 </details>
 
 ### `Player.bling` and `PlayerSet.bling`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.bling`)
+2. `Season`: alphabetical
 
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `MVP`
-* `CYA`
-* `ROY`
-* `AS`
-* `ASG MVP`
-* `HR Derby Champ`
-* `WS Wins`
-* `WS MVP`
-* `LCS MVP`
-* `SS`
-* `GG`
-* `Platinum Glove`
-* `Rivera`
-* `Hoffman`
-* `Clemente`
-* `BA Title`
-* `ERA Title`
-* `Triple Crown`
-* `TSN POY`
-* `Wilson ODP`
-* `Rolaids`
-* `Manager of the Year`
+* `Player`: `string`
+* `Season`: `string`
+* `AS`: `Int64`
+* `SS`: `Int64`
+* `GG`: `Int64`
+* `MVP`: `Int64`
+* `MVP Finish`: `Int64`
+* `CYA`: `Int64`
+* `CYA Finish`: `Int64`
+* `ROY`: `Int64`
+* `ROY Finish`: `Int64`
+* `LCS MVP`: `Int64`
+* `WS MVP`: `Int64`
+* `WS Wins`: `Int64`
+* `ASG MVP`: `Int64`
+* `HR Derby Champ`: `Int64`
+* `Platinum Glove`: `Int64`
+* `Rivera`: `Int64`
+* `Hoffman`: `Int64`
+* `Clemente`: `Int64`
+* `BA Title`: `Int64`
+* `ERA Title`: `Int64`
+* `Triple Crown`: `Int64`
+* `TSN POY`: `Int64`
+* `Wilson ODP`: `Int64`
+* `Rolaids`: `Int64`
+* `Manager of the Year`: `Int64`
+* `Player ID`: `string`
 
 </details>
 
 ### `Player.batting` and `PlayerSet.batting`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.batting`)
 2. `Game Type`: regular season -> postseason
@@ -451,103 +487,87 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Season`
-* `Age`
+* `Player`: `string`
+* `Season`: `string`
+* `Game Type`: `string`
+* `Age`: `string`
     * Missing on career totals and 162 game avg
-* `Team`
-* `Team ID`
+* `Team`: `string`
+* `League`: `string`
+* `Batting bWAR`: `Float64`
+* `G`: `Int64`
+* `PA`: `Int64`
+* `AB`: `Int64`
+* `R`: `Int64`
+* `H`: `Int64`
+* `2B`: `Int64`
+* `3B`: `Int64`
+* `HR`: `Int64`
+* `RBI`: `Int64`
+* `SB`: `Int64`
+* `CS`: `Int64`
+* `BB`: `Int64`
+* `SO`: `Int64`
+* `BA`: `Float64`
+* `OBP`: `Float64`
+* `SLG`: `Float64`
+* `OPS`: `Float64`
+* `OPS+`: `Int64`
+* `rOBA`: `Float64`
+* `Rbat+`: `Int64`
+* `TB`: `Int64`
+* `GIDP`: `Int64`
+* `HBP`: `Int64`
+* `SH`: `Int64`
+* `SF`: `Int64`
+* `IBB`: `Int64`
+* `Pos`: `string`
+* `Rbat`: `Int64`
+* `Rbaser`: `Int64`
+* `Rdp`: `Int64`
+* `Rfield`: `Int64`
+* `Rpos`: `Int64`
+* `RAA`: `Int64`
+* `WAA`: `Float64`
+* `Rrep`: `Int64`
+* `RAR`: `Int64`
+* `waaWL%`: `Float64`
+* `162WL%`: `Float64`
+* `oWAR`: `Float64`
+* `dWAR`: `Float64`
+* `oRAR`: `Int64`
+* `BAbip`: `Float64`
+* `ISO`: `Float64`
+* `HR%`: `Float64`
+* `SO%`: `Float64`
+* `BB%`: `Float64`
+* `EV`: `Float64`
+* `HardH%`: `Float64`
+* `LD%`: `Float64`
+* `GB%`: `Float64`
+* `FB%`: `Float64`
+* `GB/FB`: `Float64`
+* `Pull%`: `Float64`
+* `Cent%`: `Float64`
+* `Oppo%`: `Float64`
+* `WPA`: `Float64`
+* `cWPA`: `Float64`
+* `RE24`: `Float64`
+* `RS%`: `Float64`
+* `SB%`: `Float64`
+* `XBT%`: `Float64`
+* `Player ID`: `string`
+* `Team ID`: `string`
     * Missing on career totals, 162 game avg, and multi-team/league season summaries
-* `League`
-* `Game Type`
-* `Batting bWAR`
-* `G`
-* `PA`
-* `AB`
-* `R`
-* `H`
-* `2B`
-* `3B`
-* `HR`
-* `RBI`
-* `SB`
-* `CS`
-* `BB`
-* `SO`
-* `BA`
-* `OBP`
-* `SLG`
-* `OPS`
-* `OPS+`
-* `rOBA`
-* `Rbat+`
-* `TB`
-* `GIDP`
-* `HBP`
-* `SH`
-* `SF`
-* `IBB`
-* `Pos`
-* `Rbat`
-* `Rbaser`
-* `Rdp`
-* `Rfield`
-* `Rpos`
-* `RAA`
-* `WAA`
-* `Rrep`
-* `RAR`
-* `waaWL%`
-* `162WL%`
-* `oWAR`
-* `dWAR`
-* `oRAR`
-* `BAbip`
-* `ISO`
-* `HR%`
-* `SO%`
-* `BB%`
-* `EV`
-* `HardH%`
-* `LD%`
-* `GB%`
-* `FB%`
-* `GB/FB`
-* `Pull%`
-* `Cent%`
-* `Oppo%`
-* `WPA`
-* `cWPA`
-* `RE24`
-* `RS%`
-* `SB%`
-* `XBT%`
-* `AS`
-    * Career totals not calculated, can be found in `bling`
-* `GG`
-    * Career totals not calculated, can be found in `bling`
-* `SS`
-    * Career totals not calculated, can be found in `bling`
-* `MVP Finish`
-    * Career totals not calculated, career MVP wins can be found in `bling`
-* `CYA Finish`
-    * Career totals not calculated, career CYA wins can be found in `bling`
-* `ROY Finish`
-    * Career totals not calculated, career ROY wins can be found in `bling`
-* `LCS MVP`
-    * Career totals not calculated, can be found in `bling`
-* `WS MVP`
-    * Career totals not calculated, can be found in `bling`
 
 </details>
 
 ### `Player.pitching` and `PlayerSet.pitching`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.pitching`)
 2. `Game Type`: regular season -> postseason
@@ -556,112 +576,96 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Season`
-* `Age`
+* `Player`: `string`
+* `Season`: `string`
+* `Game Type`: `string`
+* `Age`: `string`
     * Missing on career totals and 162 game avg
-* `Team`
-* `Team ID`
-    * Missing on career totals, 162 game avg, and multi-team/league season summaries
-* `League`
-* `Game Type`
-* `Pitching bWAR`
-* `W`
-* `L`
-* `W-L%`
-* `ERA`
-* `G`
-* `GS`
-* `GF`
-* `CG`
-* `SHO`
-* `SV`
-* `IP`
-* `H`
-* `R`
-* `ER`
-* `HR`
-* `BB`
-* `IBB`
-* `SO`
-* `HBP`
-* `BK`
-* `WP`
-* `BF`
-* `ERA+`
-* `FIP`
-* `WHIP`
-* `H9`
-* `HR9`
-* `BB9`
-* `SO9`
-* `SO/BB`
-* `RA9`
-* `RA9opp`
-* `RA9def`
-* `RA9role`
-* `RA9extras`
-* `PPFp`
-* `RA9avg`
-* `RAA`
-* `WAA`
-* `gmLI`
-* `WAAadj`
-* `RAR`
-* `waaWL%`
-* `162WL%`
-* `BA`
-* `OBP`
-* `SLG`
-* `OPS`
-* `BAbip`
-* `HR%`
-* `K%`
-* `BB%`
-* `EV`
-* `HardH%`
-* `LD%`
-* `GB%`
-* `FB%`
-* `GB/FB`
-* `WPA`
-* `cWPA`
-* `RE24`
-* `AS`
-    * Career totals not calculated, can be found in `bling`
-* `GG`
-    * Career totals not calculated, can be found in `bling`
-* `SS`
-    * Career totals not calculated, can be found in `bling`
-* `MVP Finish`
-    * Career totals not calculated, career MVP wins can be found in `bling`
-* `CYA Finish`
-    * Career totals not calculated, career CYA wins can be found in `bling`
-* `ROY Finish`
-    * Career totals not calculated, career ROY wins can be found in `bling`
-* `LCS MVP`
-    * Career totals not calculated, can be found in `bling`
-* `WS MVP`
-    * Career totals not calculated, can be found in `bling`
-* `NH`
+* `Team`: `string`
+* `League`: `string`
+* `Pitching bWAR`: `Float64`
+* `W`: `Int64`
+* `L`: `Int64`
+* `W-L%`: `Float64`
+* `ERA`: `Float64`
+* `G`: `Int64`
+* `GS`: `Int64`
+* `GF`: `Int64`
+* `CG`: `Int64`
+* `SHO`: `Int64`
+* `SV`: `Int64`
+* `IP`: `Float64`
+* `H`: `Int64`
+* `R`: `Int64`
+* `ER`: `Int64`
+* `HR`: `Int64`
+* `BB`: `Int64`
+* `IBB`: `Int64`
+* `SO`: `Int64`
+* `HBP`: `Int64`
+* `BK`: `Int64`
+* `WP`: `Int64`
+* `BF`: `Int64`
+* `ERA+`: `Int64`
+* `FIP`: `Float64`
+* `WHIP`: `Float64`
+* `H9`: `Float64`
+* `HR9`: `Float64`
+* `BB9`: `Float64`
+* `SO9`: `Float64`
+* `SO/BB`: `Float64`
+* `RA9`: `Float64`
+* `RA9opp`: `Float64`
+* `RA9def`: `Float64`
+* `RA9role`: `Float64`
+* `RA9extras`: `Float64`
+* `PPFp`: `Int64`
+* `RA9avg`: `Float64`
+* `RAA`: `Int64`
+* `WAA`: `Float64`
+* `gmLI`: `Float64`
+* `WAAadj`: `Float64`
+* `RAR`: `Int64`
+* `waaWL%`: `Float64`
+* `162WL%`: `Float64`
+* `BA`: `Float64`
+* `OBP`: `Float64`
+* `SLG`: `Float64`
+* `OPS`: `Float64`
+* `BAbip`: `Float64`
+* `HR%`: `Float64`
+* `K%`: `Float64`
+* `BB%`: `Float64`
+* `EV`: `Float64`
+* `HardH%`: `Float64`
+* `LD%`: `Float64`
+* `GB%`: `Float64`
+* `FB%`: `Float64`
+* `GB/FB`: `Float64`
+* `WPA`: `Float64`
+* `cWPA`: `Float64`
+* `RE24`: `Float64`
+* `NH`: `Int64`
     * i.e., No-Hitters
     * Missing on league career totals and 162 game avg
-* `PG`
+* `PG`: `Int64`
     * i.e., Perfect Games
     * Missing on league career totals and 162 game avg
-* `CNH`
+* `CNH`: `Int64`
     * i.e., Combined No-Hitters
     * Missing on league career totals and 162 game avg
+* `Player ID`: `string`
+* `Team ID`: `string`
+    * Missing on career totals, 162 game avg, and multi-team/league season summaries
 
 </details>
 
 ### `Player.fielding` and `PlayerSet.fielding`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.fielding`)
 2. `Game Type`: regular season -> postseason
@@ -670,68 +674,52 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Season`
-* `Age`
+* `Player`: `string`
+* `Season`: `string`
+* `Game Type`: `string`
+* `Age`: `string`
     * Missing on career totals and 162 game avg
-* `Team`
-* `Team ID`
+* `Team`: `string`
+* `League`: `string`
+* `Position`: `string`
+* `G`: `Int64`
+* `GS`: `Int64`
+* `CG`: `Int64`
+* `Inn`: `Float64`
+* `Ch`: `Int64`
+* `PO`: `Int64`
+* `A`: `Int64`
+* `E`: `Int64`
+* `DP`: `Int64`
+* `Fld%`: `Float64`
+* `lgFld%`: `Float64`
+* `Rtot`: `Int64`
+* `Rtot/yr`: `Float64`
+* `Rdrs`: `Int64`
+* `Rdrs/yr`: `Float64`
+* `RF/9`: `Float64`
+* `lgRF9`: `Float64`
+* `RF/G`: `Float64`
+* `lgRFG`: `Float64`
+* `PB`: `Int64`
+* `WP`: `Int64`
+* `SB`: `Int64`
+* `CS`: `Int64`
+* `CS%`: `Float64`
+* `lgCS%`: `Float64`
+* `Pick`: `Int64`
+* `Player ID`: `string`
+* `Team ID`: `string`
     * Missing on career totals, 162 game avg, and multi-team/league season summaries
-* `League`
-* `Game Type`
-* `Position`
-* `G`
-* `GS`
-* `CG`
-* `Inn`
-* `Ch`
-* `PO`
-* `A`
-* `E`
-* `DP`
-* `Fld%`
-* `lgFld%`
-* `Rtot`
-* `Rtot/yr`
-* `Rdrs`
-* `Rdrs/yr`
-* `RF/9`
-* `lgRF9`
-* `RF/G`
-* `lgRFG`
-* `PB`
-* `WP`
-* `SB`
-* `CS`
-* `CS%`
-* `lgCS%`
-* `Pick`
-* `AS`
-    * Career totals not calculated, can be found in `bling`
-* `GG`
-    * Career totals not calculated, can be found in `bling`
-* `SS`
-    * Career totals not calculated, can be found in `bling`
-* `MVP Finish`
-    * Career totals not calculated, career MVP wins can be found in `bling`
-* `CYA Finish`
-    * Career totals not calculated, career CYA wins can be found in `bling`
-* `ROY Finish`
-    * Career totals not calculated, career ROY wins can be found in `bling`
-* `LCS MVP`
-    * Career totals not calculated, can be found in `bling`
-* `WS MVP`
-    * Career totals not calculated, can be found in `bling`
 
 </details>
 
 ### `Player.salaries` and `PlayerSet.salaries`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `PlayerSet()` (only for `PlayerSet.salaries`)
 2. Source order
@@ -739,73 +727,119 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Year`
-* `Age`
-* `Team`
-* `Salary`
-* `Service Time`
-* `Sources`
-* `Notes/Other Sources`
+* `Player`: `string`
+* `Year`: `string`
+* `Age`: `string`
+* `Team`: `string`
+* `Salary`: `Int64`
+* `Option Year`: `boolean`
+* `Service Time`: `Float64`
+* `Sources`: `string`
+* `Notes/Other Sources`: `string`
+* `Player ID`: `string`
 
 </details>
 
 ### `Team.info` and `TeamSet.info`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `TeamSet()` (only for `TeamSet.info`)
 
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Team`
-* `Season`
-* `Team ID`
-* `Wins`
-* `Losses`
-* `Ties`
-* `W-L%`
-* `Division Finish`
-* `Division`
-* `Postseason Finish`
-* `Managers`
+* `Team ID`: `string`
+* `Team`: `string`
+* `Season`: `Int64`
+* `Wins`: `Int64`
+* `Losses`: `Int64`
+* `Ties`: `Int64`
+* `W-L%`: `Float64`
+* `Division Finish`: `Int64`
+* `Division`: `string`
+* `Postseason Finish`: `string`
+* `Managers`: `string`
     * Semicolon-delimited list
-* `President`
-* `General Manager`
-* `Farm Director`
-* `Scouting Director`
-* `Venues`
+* `President`: `string`
+* `General Manager`: `string`
+* `Farm Director`: `string`
+* `Scouting Director`: `string`
+* `Venues`: `string`
     * Semicolon-delimited list
-* `Attendance`
-* `Attendance Rank`
-* `Multi-Year Batting Park Factor`
-* `Multi-Year Pitching Park Factor`
-* `One-Year Batting Park Factor`
-* `One-Year Pitching Park Factor`
-* `Pythagorean Wins`
-* `Pythagorean Losses`
-* `Pythagorean W-L%`
-* `Runs`
-* `Runs Allowed`
-* `Team Gold Glove`
-* `Pennant`
-* `World Series`
-* `Number of Players`
-* `Number of Pitchers`
+* `Attendance`: `Int64`
+* `Attendance Rank`: `string`
+* `Multi-Year Batting Park Factor`: `Int64`
+* `Multi-Year Pitching Park Factor`: `Int64`
+* `One-Year Batting Park Factor`: `Int64`
+* `One-Year Pitching Park Factor`: `Int64`
+* `Pythagorean Wins`: `Int64`
+* `Pythagorean Losses`: `Int64`
+* `Pythagorean W-L%`: `Float64`
+* `Runs`: `Int64`
+* `Runs Allowed`: `Int64`
+* `Number of Players`: `Int64`
+* `Number of Pitchers`: `Int64`
+* `Overall Wins`: `Int64`
+    * Only available for Negro League teams,
+      includes [non-league games](https://www.baseball-reference.com/about/negro-leagues-data.shtml#nlb-game-types)
+* `Overall Losses`: `Int64`
+    * Only available for Negro League teams,
+      includes [non-league games](https://www.baseball-reference.com/about/negro-leagues-data.shtml#nlb-game-types)
+* `Overall Ties`: `Int64`
+    * Only available for Negro League teams,
+      includes [non-league games](https://www.baseball-reference.com/about/negro-leagues-data.shtml#nlb-game-types)
+* `Overall W-L%`: `Float64`
+    * Only available for Negro League teams,
+      includes [non-league games](https://www.baseball-reference.com/about/negro-leagues-data.shtml#nlb-game-types)
+
+</details>
+
+### `Team.bling` and `TeamSet.bling`
+
+<details>
+<summary>See sort order</summary>
+
+1. Input order in `TeamSet()` (only for `TeamSet.bling`)
+2. `Player`: players -> team totals
+3. `Player ID`: reverse alphabetical
+
+</details>
+
+<details>
+<summary>See columns and dtypes</summary>
+
+* `Team`: `string`
+* `Season`: `Int64`
+* `Player`: `string`
+* `AS`: `Int64`
+* `GG`: `Int64`
+* `SS`: `Int64`
+* `MVP`: `Int64`
+* `MVP Finish`: `Int64`
+* `CYA`: `Int64`
+* `CYA Finish`: `Int64`
+* `ROY`: `Int64`
+* `ROY Finish`: `Int64`
+* `LCS MVP`: `Int64`
+* `WS MVP`: `Int64`
+* `Team Gold Glove`: `Int64`
+* `Pennant`: `Int64`
+* `World Series`: `Int64`
+* `Team ID`: `string`
+* `Player ID`: `string`
 
 </details>
 
 ### `Team.batting` and `TeamSet.batting`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `TeamSet()` (only for `TeamSet.batting`)
 2. `Game Type`: regular season -> postseason
@@ -814,73 +848,65 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Team`
-* `Season`
-* `Team ID`
-* `Game Type`
-* `Age`
-* `Position`
-* `Batting bWAR`
-* `G`
-* `PA`
-* `AB`
-* `R`
-* `H`
-* `2B`
-* `3B`
-* `HR`
-* `RBI`
-* `SB`
-* `CS`
-* `BB`
-* `SO`
-* `BA`
-* `OBP`
-* `SLG`
-* `OPS`
-* `OPS+`
-* `rOBA`
-* `Rbat+`
-* `TB`
-* `GIDP`
-* `HBP`
-* `SH`
-* `SF`
-* `IBB`
-* `Pos`
-* `Rbat`
-* `Rbaser`
-* `Rdp`
-* `Rfield`
-* `Rpos`
-* `RAA`
-* `WAA`
-* `Rrep`
-* `RAR`
-* `waaWL%`
-* `162WL%`
-* `oWAR`
-* `dWAR`
-* `oRAR`
-* `AS`
-* `GG`
-* `SS`
-* `MVP Finish`
-* `CYA Finish`
-* `ROY Finish`
-* `LCS MVP`
-* `WS MVP`
+* `Team`: `string`
+* `Season`: `Int64`
+* `Game Type`: `string`
+* `Player`: `string`
+* `Age`: `string`
+* `Position`: `string`
+* `Batting bWAR`: `Float64`
+* `G`: `Int64`
+* `PA`: `Int64`
+* `AB`: `Int64`
+* `R`: `Int64`
+* `H`: `Int64`
+* `2B`: `Int64`
+* `3B`: `Int64`
+* `HR`: `Int64`
+* `RBI`: `Int64`
+* `SB`: `Int64`
+* `CS`: `Int64`
+* `BB`: `Int64`
+* `SO`: `Int64`
+* `BA`: `Float64`
+* `OBP`: `Float64`
+* `SLG`: `Float64`
+* `OPS`: `Float64`
+* `OPS+`: `Int64`
+* `rOBA`: `Float64`
+* `Rbat+`: `Int64`
+* `TB`: `Int64`
+* `GIDP`: `Int64`
+* `HBP`: `Int64`
+* `SH`: `Int64`
+* `SF`: `Int64`
+* `IBB`: `Int64`
+* `Pos`: `string`
+* `Rbat`: `Int64`
+* `Rbaser`: `Int64`
+* `Rdp`: `Int64`
+* `Rfield`: `Int64`
+* `Rpos`: `Int64`
+* `RAA`: `Int64`
+* `WAA`: `Float64`
+* `Rrep`: `Int64`
+* `RAR`: `Int64`
+* `waaWL%`: `Float64`
+* `162WL%`: `Float64`
+* `oWAR`: `Float64`
+* `dWAR`: `Float64`
+* `oRAR`: `Int64`
+* `Team ID`: `string`
+* `Player ID`: `string`
 
 </details>
 
 ### `Team.pitching` and `TeamSet.pitching`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `TeamSet()` (only for `TeamSet.pitching`)
 2. `Game Type`: regular season -> postseason
@@ -889,82 +915,74 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Team`
-* `Season`
-* `Team ID`
-* `Game Type`
-* `Age`
-* `Position`
-* `Pitching bWAR`
-* `W`
-* `L`
-* `W-L%`
-* `ERA`
-* `G`
-* `GS`
-* `GF`
-* `CG`
-* `SHO`
-* `SV`
-* `IP`
-* `H`
-* `R`
-* `ER`
-* `HR`
-* `BB`
-* `IBB`
-* `SO`
-* `HBP`
-* `BK`
-* `WP`
-* `BF`
-* `ERA+`
-* `FIP`
-* `WHIP`
-* `H9`
-* `HR9`
-* `BB9`
-* `SO9`
-* `SO/BB`
-* `RA9`
-* `RA9opp`
-* `RA9def`
-* `RA9role`
-* `RA9extras`
-* `PPFp`
-* `RA9avg`
-* `RAA`
-* `WAA`
-* `gmLI`
-* `WAAadj`
-* `RAR`
-* `waaWL%`
-* `162WL%`
-* `AS`
-* `GG`
-* `SS`
-* `MVP Finish`
-* `CYA Finish`
-* `ROY Finish`
-* `LCS MVP`
-* `WS MVP`
-* `NH`
+* `Team`: `string`
+* `Season`: `Int64`
+* `Game Type`: `string`
+* `Player`: `string`
+* `Age`: `string`
+* `Position`: `string`
+* `Pitching bWAR`: `Float64`
+* `W`: `Int64`
+* `L`: `Int64`
+* `W-L%`: `Float64`
+* `ERA`: `Float64`
+* `G`: `Int64`
+* `GS`: `Int64`
+* `GF`: `Int64`
+* `CG`: `Int64`
+* `SHO`: `Int64`
+* `SV`: `Int64`
+* `IP`: `Float64`
+* `H`: `Int64`
+* `R`: `Int64`
+* `ER`: `Int64`
+* `HR`: `Int64`
+* `BB`: `Int64`
+* `IBB`: `Int64`
+* `SO`: `Int64`
+* `HBP`: `Int64`
+* `BK`: `Int64`
+* `WP`: `Int64`
+* `BF`: `Int64`
+* `ERA+`: `Int64`
+* `FIP`: `Float64`
+* `WHIP`: `Float64`
+* `H9`: `Float64`
+* `HR9`: `Float64`
+* `BB9`: `Float64`
+* `SO9`: `Float64`
+* `SO/BB`: `Float64`
+* `RA9`: `Float64`
+* `RA9opp`: `Float64`
+* `RA9def`: `Float64`
+* `RA9role`: `Float64`
+* `RA9extras`: `Float64`
+* `PPFp`: `Int64`
+* `RA9avg`: `Float64`
+* `RAA`: `Int64`
+* `WAA`: `Float64`
+* `gmLI`: `Float64`
+* `WAAadj`: `Float64`
+* `RAR`: `Int64`
+* `waaWL%`: `Float64`
+* `162WL%`: `Float64`
+* `NH`: `Int64`
     * i.e., No-Hitters
-* `PG`
+* `PG`: `Int64`
     * i.e., Perfect Games
-* `CNH`
+* `CNH`: `Int64`
     * i.e., Combined No-Hitters
+* `Team ID`: `string`
+* `Player ID`: `string`
 
 </details>
 
 ### `Team.fielding` and `TeamSet.fielding`
 
 <details>
-<summary>See sort</summary>
+<summary>See sort order</summary>
 
 1. Input order in `TeamSet()` (only for `TeamSet.fielding`)
 2. `Game Type`: regular season -> postseason
@@ -973,47 +991,39 @@ Descriptive information about the DataFrames produced by brlib
 </details>
 
 <details>
-<summary>See columns</summary>
+<summary>See columns and dtypes</summary>
 
-* `Player`
-* `Player ID`
-* `Team`
-* `Season`
-* `Team ID`
-* `Game Type`
-* `Age`
-* `G`
-* `GS`
-* `CG`
-* `Inn`
-* `Ch`
-* `PO`
-* `A`
-* `E`
-* `DP`
-* `Fld%`
-* `Rtot`
-* `Rtot/yr`
-* `Rdrs`
-* `Rdrs/yr`
-* `RF/9`
-* `lgRF9`
-* `RF/G`
-* `lgRFG`
-* `PB`
-* `WP`
-* `SB`
-* `CS`
-* `CS%`
-* `Pick`
-* `Pos`
-* `AS`
-* `GG`
-* `SS`
-* `MVP Finish`
-* `CYA Finish`
-* `ROY Finish`
-* `LCS MVP`
-* `WS MVP`
+* `Team`: `string`
+* `Season`: `Int64`
+* `Game Type`: `string`
+* `Player`: `string`
+* `Age`: `string`
+* `G`: `Int64`
+* `GS`: `Int64`
+* `CG`: `Int64`
+* `Inn`: `Float64`
+* `Ch`: `Int64`
+* `PO`: `Int64`
+* `A`: `Int64`
+* `E`: `Int64`
+* `DP`: `Int64`
+* `Fld%`: `Float64`
+* `Rtot`: `Int64`
+* `Rtot/yr`: `Float64`
+* `Rdrs`: `Int64`
+* `Rdrs/yr`: `Float64`
+* `RF/9`: `Float64`
+* `lgRF9`: `Float64`
+* `RF/G`: `Float64`
+* `lgRFG`: `Float64`
+* `PB`: `Int64`
+* `WP`: `Int64`
+* `SB`: `Int64`
+* `CS`: `Int64`
+* `CS%`: `Float64`
+* `Pick`: `Int64`
+* `Pos`: `string`
+* `Team ID`: `string`
+* `Player ID`: `string`
 
 </details>

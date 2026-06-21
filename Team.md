@@ -46,6 +46,11 @@ with a `page` argument. If neither of these arguments is given, an exception is 
     Contains information about the team, its results, and its personnel. [See DataFrame
     info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teaminfo-and-teamsetinfo)
 
+* `bling`: `pandas.DataFrame`
+
+    Contains the team's accolades and those of its players. [See DataFrame
+    info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#teambling-and-teamsetbling)
+
 * `batting`: `pandas.DataFrame`
 
     Contains the team's batting and baserunning stats from the two batting tables. [See

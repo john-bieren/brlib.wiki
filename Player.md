@@ -42,8 +42,7 @@ with a `page` argument. If neither of these arguments is given, an exception is 
 
 * `bling`: `pandas.DataFrame`
 
-    Contains the player's career accolades as displayed by the banners in the upper right-hand
-    corner of their page. [See DataFrame
+    Contains the player's career accolades. [See DataFrame
     info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#playerbling-and-playersetbling)
 
 * `batting`: `pandas.DataFrame`

@@ -1,4 +1,4 @@
-# brlib v0.5.0
+# brlib v0.6.0
 
 > [!IMPORTANT]
 > brlib is in beta, breaking changes are possible until the release of version 1.

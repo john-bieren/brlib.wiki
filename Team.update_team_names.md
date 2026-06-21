@@ -14,9 +14,9 @@ None
 >>> t = br.Team("LAA2015")
 >>> t.info["Team"]
 0    Los Angeles Angels of Anaheim
-Name: Team, dtype: object
+Name: Team, dtype: string
 >>> t.update_team_names()
 >>> t.info["Team"]
 0    Los Angeles Angels
-Name: Team, dtype: object
+Name: Team, dtype: string
 ```

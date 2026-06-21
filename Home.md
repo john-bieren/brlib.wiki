@@ -5,7 +5,8 @@ Reference](https://www.baseball-reference.com).
 
 ### Core Classes
 
-Collections of statistics and information about their subject.
+Objects representing individual games, players, and teams, with attributes containing statistics and
+metadata.
 
 * [`Game`](https://github.com/john-bieren/brlib/wiki/Game)
     * [`Game.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Game.add_no_hitters)
@@ -21,7 +22,8 @@ Collections of statistics and information about their subject.
 
 ### `find` Functions
 
-Find the list of subject IDs satisfying a set of search parameters.
+Search helpers that return IDs matching your criteria, which can then be passed to `get` functions
+to load class instances.
 
 * [`find_asg`](https://github.com/john-bieren/brlib/wiki/find_asg)
 * [`find_games`](https://github.com/john-bieren/brlib/wiki/find_games)
@@ -32,7 +34,7 @@ Find the list of subject IDs satisfying a set of search parameters.
 
 ### `get` Functions
 
-Convert a list of subject IDs into a list of instances of the corresponding class.
+Utilities for converting lists of IDs into class instances.
 
 * [`get_games`](https://github.com/john-bieren/brlib/wiki/get_games)
 * [`get_players`](https://github.com/john-bieren/brlib/wiki/get_players)
@@ -40,7 +42,7 @@ Convert a list of subject IDs into a list of instances of the corresponding clas
 
 ### Collection Classes
 
-Aggregate the contents of multiple data class objects into a single object for easy analysis of
+Container objects for combining many class instances into one interface, simplifying analysis across
 larger samples.
 
 * [`GameSet`](https://github.com/john-bieren/brlib/wiki/GameSet)

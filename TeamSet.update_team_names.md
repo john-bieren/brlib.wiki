@@ -17,10 +17,10 @@ None
 >>> ts.info["Team"]
 0     Brooklyn Robins
 1    New York Yankees
-Name: Team, dtype: object
+Name: Team, dtype: string
 >>> ts.update_team_names()
 >>> ts.info["Team"]
 0    Brooklyn Dodgers
 1    New York Yankees
-Name: Team, dtype: object
+Name: Team, dtype: string
 ```
