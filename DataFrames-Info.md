@@ -822,15 +822,21 @@ Descriptive information about the DataFrames produced by brlib
 * `SS`: `Int64`
 * `MVP`: `Int64`
 * `MVP Finish`: `Int64`
+    * Team totals contain the number of vote getters on the team
 * `CYA`: `Int64`
 * `CYA Finish`: `Int64`
+    * Team totals contain the number of vote getters on the team
 * `ROY`: `Int64`
 * `ROY Finish`: `Int64`
+    * Team totals contain the number of vote getters on the team
 * `LCS MVP`: `Int64`
 * `WS MVP`: `Int64`
 * `Team Gold Glove`: `Int64`
+    * Only available as team totals
 * `Pennant`: `Int64`
+    * Only available as team totals
 * `World Series`: `Int64`
+    * Only available as team totals
 * `Team ID`: `string`
 * `Player ID`: `string`
 
