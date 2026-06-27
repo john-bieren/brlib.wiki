@@ -1,9 +1,3 @@
-## Known brlib Issues
-
-* No known issues at this time
-
-## Known Baseball Reference Issues
-
 * Some team pages have not been migrated to updated tables, making them unreadable to brlib:
 
     * [PC1938](https://www.baseball-reference.com/teams/PC/1938.shtml)
