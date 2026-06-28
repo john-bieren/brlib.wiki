@@ -13,22 +13,22 @@ Returns a list of game IDs, which can be an input to
 * `seasons`: `str` or `list[str]`, default `"ALL"`
 
     A year, inclusive range of years (e.g., `"2017-2019"`), `"ALL"`, or a list of multiple such
-    inputs which specify the seasons from which to find games.
+    inputs that specify the seasons from which to find games.
 
 * `opponents`: `str` or `list[str]`, default `"ALL"`
 
-    A valid `teams` input specifying the opponents which `teams` must be facing in returned
+    A valid `teams` input specifying the opponents that `teams` must be facing in returned
     games.
 
 * `dates`: `str` or `list[str]`, default `"ALL"`
 
     A string representing a date in MMDD format as a number (e.g., `"1005"` or `"704"`), an
     inclusive range of such numbers (e.g., `"927-1002"`), `"ALL"`, or a list of multiple such
-    inputs which specify the dates from which games should be found.
+    inputs that specify the dates from which games should be found.
 
 * `home_away`: `str`, default `"ALL"`
 
-    `"HOME"`, `"AWAY"`, or `"ALL"` to specify the role which `teams` should have in returned
+    `"HOME"`, `"AWAY"`, or `"ALL"` to specify the role that `teams` should have in returned
     games.
 
 * `game_type`: `str`, default `"ALL"`

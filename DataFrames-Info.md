@@ -125,7 +125,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Game`: `string`
 * `Player`: `string`
 * `Position`: `string`
 * `AB`: `Int64`
@@ -182,8 +181,6 @@ Descriptive information about the DataFrames produced by brlib
     * Only available as team totals
 * `RISP`: `string`
     * Only available as team totals
-* `Team`: `string`
-* `Opponent`: `string`
 * `Game ID`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
@@ -207,7 +204,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Game`: `string`
 * `Player`: `string`
 * `Position`: `string`
 * `IP`: `Float64`
@@ -258,8 +254,6 @@ Descriptive information about the DataFrames produced by brlib
     * i.e., Perfect Games
 * `CNH`: `Int64`
     * i.e., Combined No-Hitters
-* `Team`: `string`
-* `Opponent`: `string`
 * `Game ID`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
@@ -286,7 +280,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Game`: `string`
 * `Player`: `string`
 * `Position`: `string`
 * `PO`: `Int64`
@@ -309,8 +302,6 @@ Descriptive information about the DataFrames produced by brlib
 * `1B Pick`: `Int64`
 * `2B Pick`: `Int64`
 * `3B Pick`: `Int64`
-* `Team`: `string`
-* `Opponent`: `string`
 * `Game ID`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
@@ -333,7 +324,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Game`: `string`
 * `Team`: `string`
 * `Score`: `Int64`
 * `Record`: `string`
@@ -361,7 +351,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Game`: `string`
 * `Umpire`: `string`
 * `Position`: `string`
 * `Game ID`: `string`
@@ -444,7 +433,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Player`: `string`
 * `Season`: `string`
 * `AS`: `Int64`
 * `SS`: `Int64`
@@ -489,9 +477,7 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Player`: `string`
 * `Season`: `string`
-* `Game Type`: `string`
 * `Age`: `string`
     * Missing on career totals and 162 game avg
 * `Team`: `string`
@@ -558,6 +544,7 @@ Descriptive information about the DataFrames produced by brlib
 * `RS%`: `Float64`
 * `SB%`: `Float64`
 * `XBT%`: `Float64`
+* `Game Type`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
     * Missing on career totals, 162 game avg, and multi-team/league season summaries
@@ -578,9 +565,7 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Player`: `string`
 * `Season`: `string`
-* `Game Type`: `string`
 * `Age`: `string`
     * Missing on career totals and 162 game avg
 * `Team`: `string`
@@ -656,6 +641,7 @@ Descriptive information about the DataFrames produced by brlib
 * `CNH`: `Int64`
     * i.e., Combined No-Hitters
     * Missing on league career totals and 162 game avg
+* `Game Type`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
     * Missing on career totals, 162 game avg, and multi-team/league season summaries
@@ -676,9 +662,7 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Player`: `string`
 * `Season`: `string`
-* `Game Type`: `string`
 * `Age`: `string`
     * Missing on career totals and 162 game avg
 * `Team`: `string`
@@ -710,6 +694,7 @@ Descriptive information about the DataFrames produced by brlib
 * `CS%`: `Float64`
 * `lgCS%`: `Float64`
 * `Pick`: `Int64`
+* `Game Type`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
     * Missing on career totals, 162 game avg, and multi-team/league season summaries
@@ -729,7 +714,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Player`: `string`
 * `Year`: `string`
 * `Age`: `string`
 * `Team`: `string`
@@ -814,8 +798,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Team`: `string`
-* `Season`: `Int64`
 * `Player`: `string`
 * `AS`: `Int64`
 * `GG`: `Int64`
@@ -856,9 +838,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Team`: `string`
-* `Season`: `Int64`
-* `Game Type`: `string`
 * `Player`: `string`
 * `Age`: `string`
 * `Position`: `string`
@@ -904,6 +883,7 @@ Descriptive information about the DataFrames produced by brlib
 * `oWAR`: `Float64`
 * `dWAR`: `Float64`
 * `oRAR`: `Int64`
+* `Game Type`: `string`
 * `Team ID`: `string`
 * `Player ID`: `string`
 
@@ -923,9 +903,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Team`: `string`
-* `Season`: `Int64`
-* `Game Type`: `string`
 * `Player`: `string`
 * `Age`: `string`
 * `Position`: `string`
@@ -980,6 +957,7 @@ Descriptive information about the DataFrames produced by brlib
     * i.e., Perfect Games
 * `CNH`: `Int64`
     * i.e., Combined No-Hitters
+* `Game Type`: `string`
 * `Team ID`: `string`
 * `Player ID`: `string`
 
@@ -999,9 +977,6 @@ Descriptive information about the DataFrames produced by brlib
 <details>
 <summary>See columns and dtypes</summary>
 
-* `Team`: `string`
-* `Season`: `Int64`
-* `Game Type`: `string`
 * `Player`: `string`
 * `Age`: `string`
 * `G`: `Int64`
@@ -1029,6 +1004,7 @@ Descriptive information about the DataFrames produced by brlib
 * `CS%`: `Float64`
 * `Pick`: `Int64`
 * `Pos`: `string`
+* `Game Type`: `string`
 * `Team ID`: `string`
 * `Player ID`: `string`
 

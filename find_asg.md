@@ -1,4 +1,4 @@
-Returns a list of All-Star Game IDs which can be an input to
+Returns a list of All-Star Game IDs, which can be an input to
 [`get_games`](https://github.com/john-bieren/brlib/wiki/get_games).
 
 ## Parameters
@@ -6,7 +6,7 @@ Returns a list of All-Star Game IDs which can be an input to
 * `seasons`: `str` or `list[str]`, default `"ALL"`
 
     A year, inclusive range of years (e.g., `"2017-2019"`), `"ALL"`, or a list of multiple such
-    inputs which specify the seasons from which to find All-Star Games.
+    inputs that specify the seasons from which to find All-Star Games.
 
 ## Returns
 
@@ -14,7 +14,7 @@ Returns a list of All-Star Game IDs which can be an input to
 
 ## Examples
 
-Seasons which did not have All-Star Games are taken into account:
+Seasons that did not have All-Star Games are taken into account:
 
 ```
 >>> br.find_asg("2019-2022")

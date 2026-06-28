@@ -73,7 +73,7 @@ with a `page` argument. If neither of these arguments is given, an exception is 
 
 * `linescore`: `pandas.DataFrame`
 
-    Contains the game's linescore, a box score fixture which displays the teams' run totals by
+    Contains the game's linescore, a box score fixture that displays the teams' run totals by
     inning, as well as their total runs, hits, and errors. [See DataFrame
     info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info#gamelinescore)
 
