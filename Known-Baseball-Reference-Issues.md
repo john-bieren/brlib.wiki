@@ -1,10 +1,3 @@
-* Some team pages have not been migrated to updated tables, making them unreadable to brlib:
-
-    * [PC1938](https://www.baseball-reference.com/teams/PC/1938.shtml)
-    * [TC21939](https://www.baseball-reference.com/teams/TC2/1939.shtml)
-    * [TC1939](https://www.baseball-reference.com/teams/TC/1939.shtml)
-    * [TC1940](https://www.baseball-reference.com/teams/TC/1940.shtml)
-
 * Some player pages lack complete birthplaces (either city or country), which are excluded by brlib.
   Below are all known cases:
 
@@ -59,3 +52,13 @@
 
         * [CLE](https://www.baseball-reference.com/teams/CLE/attend.shtml) (1916-1920)
         * [TOL](https://www.baseball-reference.com/teams/TOL/attend.shtml) (Part of 1884)
+
+* Some players are excluded from search bar suggestions, and therefore also from the output of the
+  `all_players` function. Below are all known cases (all of whom were 1930 Louisville Black Caps):
+
+    * [blue02](https://www.baseball-reference.com/players/b/blue02.shtml)
+    * [cable01](https://www.baseball-reference.com/players/c/cable01.shtml)
+    * [field05](https://www.baseball-reference.com/players/f/field05.shtml)
+    * [hudsowi01](https://www.baseball-reference.com/players/h/hudsowi01.shtml)
+    * [massemo01](https://www.baseball-reference.com/players/m/massemo01.shtml)
+    * [norrisl01](https://www.baseball-reference.com/players/n/norrisl01.shtml)
