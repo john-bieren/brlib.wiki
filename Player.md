@@ -19,12 +19,6 @@ with a `page` argument. If neither of these arguments is given, an exception is 
     empty by default (may require an additional request). If no value is passed, the value of
     `options.add_no_hitters` is used.
 
-* `update_team_names`: `bool` or `None`, default `None`
-
-    Whether to standardize the team name in `Player.info["Draft Team"]` such that teams are
-    identified by one name, excluding relocations. If no value is passed, the value of
-    `options.update_team_names` is used. `Player.salaries["Team"]` is not updated.
-
 ## Attributes
 
 * `id`: `str`
@@ -88,4 +82,3 @@ Load a player:
 ## Methods
 
 * [`Player.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/Player.add_no_hitters)
-* [`Player.update_team_names`](https://github.com/john-bieren/brlib/wiki/Player.update_team_names)

@@ -65,4 +65,3 @@ PlayerSet(Player("lewisky01"), Player("sanchsi01"))
 ## Methods
 
 * [`PlayerSet.add_no_hitters`](https://github.com/john-bieren/brlib/wiki/PlayerSet.add_no_hitters)
-* [`PlayerSet.update_team_names`](https://github.com/john-bieren/brlib/wiki/PlayerSet.update_team_names)

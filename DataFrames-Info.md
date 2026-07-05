@@ -250,10 +250,13 @@ Descriptive information about the DataFrames produced by brlib
 * `IBB`: `Int64`
 * `NH`: `Int64`
     * i.e., No-Hitters
+    * Missing unless `add_no_hitters` is used
 * `PG`: `Int64`
     * i.e., Perfect Games
+    * Missing unless `add_no_hitters` is used
 * `CNH`: `Int64`
     * i.e., Combined No-Hitters
+    * Missing unless `add_no_hitters` is used
 * `Game ID`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
@@ -388,6 +391,7 @@ Descriptive information about the DataFrames produced by brlib
 * `Death State/Province`: `string`
 * `Death Country`: `string`
 * `Draft Team`: `string`
+* `Draft Franchise`: `string`
 * `Draft Round`: `Int64`
 * `Draft Pick`: `Int64`
 * `Draft Year`: `Int64`
@@ -414,7 +418,6 @@ Descriptive information about the DataFrames produced by brlib
 * `Years Played`: `Int64`
 * `Teams Played For`: `Int64`
 * `Most Teams in a Year`: `Int64`
-* `Draft Team ID`: `string`
 * `Debut Game ID`: `string`
 * `Last Game ID`: `string`
 
@@ -634,12 +637,15 @@ Descriptive information about the DataFrames produced by brlib
 * `RE24`: `Float64`
 * `NH`: `Int64`
     * i.e., No-Hitters
+    * Missing unless `add_no_hitters` is used
     * Missing on league career totals and 162 game avg
 * `PG`: `Int64`
     * i.e., Perfect Games
+    * Missing unless `add_no_hitters` is used
     * Missing on league career totals and 162 game avg
 * `CNH`: `Int64`
     * i.e., Combined No-Hitters
+    * Missing unless `add_no_hitters` is used
     * Missing on league career totals and 162 game avg
 * `Game Type`: `string`
 * `Player ID`: `string`
@@ -953,10 +959,13 @@ Descriptive information about the DataFrames produced by brlib
 * `162WL%`: `Float64`
 * `NH`: `Int64`
     * i.e., No-Hitters
+    * Missing unless `add_no_hitters` is used
 * `PG`: `Int64`
     * i.e., Perfect Games
+    * Missing unless `add_no_hitters` is used
 * `CNH`: `Int64`
     * i.e., Combined No-Hitters
+    * Missing unless `add_no_hitters` is used
 * `Game Type`: `string`
 * `Team ID`: `string`
 * `Player ID`: `string`

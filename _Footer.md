@@ -1,13 +1,11 @@
-# brlib v0.7.0
-
-> [!IMPORTANT]
-> brlib is in beta, breaking changes are possible until the release of version 1.
+# brlib v1.0.0
 
 ## brlib Usage Notes
 
+* Changes to data availability on Baseball Reference may occur between major versions.
 * Unless otherwise noted, string arguments are case-insensitive.
-* Between major versions, DataFrames may have new columns added between existing ones, so locating
-  columns by index is risky.
+* Between major versions, new columns may be added to DataFrames between existing columns, so avoid
+  locating columns by index.
 
 ## Data Use
 
