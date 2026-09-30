@@ -6,8 +6,8 @@ value, unless the assigned value is `None`, which removes a previous assignment.
 
 * `add_no_hitters`, default `False`
 
-    Default value for `add_no_hitters` arguments when initializing `Game`, `Player`, and `Team`
-    objects.
+    Default value for the `add_no_hitters` argument when initializing `Game`, `Player`, and
+    `Team` objects.
 
 * `dev_alerts`, default `False`
 
@@ -50,12 +50,18 @@ value, unless the assigned value is `None`, which removes a previous assignment.
 
 * `update_team_names`, default `False`
 
-    Default value for `update_team_names` arguments when initializing `Game` and `Team` objects.
+    Default value for the `update_team_names` argument when initializing `Game` and `Team`
+    objects.
 
 * `update_venue_names`, default `False`
 
-    Default value for `update_venue_names` arguments when initializing `Game` and `Team`
+    Default value for the `update_venue_names` argument when initializing `Game` and `Team`
     objects.
+
+* `validate_ids`, default `True`
+
+    Default value for the `validate_ids` argument when initializing `Game`, `Player`, and `Team`
+    objects, and when calling `get_games`, `get_players`, and `get_teams`.
 
 ## Examples
 

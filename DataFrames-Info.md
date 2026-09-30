@@ -165,17 +165,31 @@ Descriptive information about the DataFrames produced by brlib
 * `GDP`: `Int64`
 * `IBB`: `Int64`
 * `SB`: `Int64`
+    * To be removed in version 2
 * `CS`: `Int64`
+    * To be removed in version 2
 * `Pick`: `Int64`
+* `OFA`: `Int64`
+    * i.e., Outfield Assists
 * `2B SB`: `Int64`
+    * To be removed in version 2
 * `3B SB`: `Int64`
+    * To be removed in version 2
 * `HP SB`: `Int64`
+    * To be removed in version 2
 * `2B CS`: `Int64`
+    * To be removed in version 2
 * `3B CS`: `Int64`
+    * To be removed in version 2
 * `HP CS`: `Int64`
+    * To be removed in version 2
 * `1B Pick`: `Int64`
 * `2B Pick`: `Int64`
 * `3B Pick`: `Int64`
+* `1B OFA`: `Int64`
+* `2B OFA`: `Int64`
+* `3B OFA`: `Int64`
+* `HP OFA`: `Int64`
 * `2-Out RBI`: `Int64`
 * `LOB`: `Int64`
     * Only available as team totals
@@ -290,21 +304,41 @@ Descriptive information about the DataFrames produced by brlib
 * `E`: `Int64`
 * `DP`: `Int64`
 * `TP`: `Int64`
-* `OFA`: `Int64`
-    * i.e., Outfield Assists
 * `PB`: `Int64`
 * `SB`: `Int64`
 * `CS`: `Int64`
+* `SB as C`: `Int64`
+* `CS as C`: `Int64`
+* `SB as P`: `Int64`
+* `CS as P`: `Int64`
 * `Pick`: `Int64`
+* `OFA`: `Int64`
+    * i.e., Outfield Assists
 * `2B SB`: `Int64`
 * `3B SB`: `Int64`
 * `HP SB`: `Int64`
 * `2B CS`: `Int64`
 * `3B CS`: `Int64`
 * `HP CS`: `Int64`
+* `2B SB as C`: `Int64`
+* `3B SB as C`: `Int64`
+* `HP SB as C`: `Int64`
+* `2B CS as C`: `Int64`
+* `3B CS as C`: `Int64`
+* `HP CS as C`: `Int64`
+* `2B SB as P`: `Int64`
+* `3B SB as P`: `Int64`
+* `HP SB as P`: `Int64`
+* `2B CS as P`: `Int64`
+* `3B CS as P`: `Int64`
+* `HP CS as P`: `Int64`
 * `1B Pick`: `Int64`
 * `2B Pick`: `Int64`
 * `3B Pick`: `Int64`
+* `1B OFA`: `Int64`
+* `2B OFA`: `Int64`
+* `3B OFA`: `Int64`
+* `HP OFA`: `Int64`
 * `Game ID`: `string`
 * `Player ID`: `string`
 * `Team ID`: `string`
@@ -446,9 +480,9 @@ Descriptive information about the DataFrames produced by brlib
 * `CYA Finish`: `Int64`
 * `ROY`: `Int64`
 * `ROY Finish`: `Int64`
-* `LCS MVP`: `Int64`
-* `WS MVP`: `Int64`
 * `WS Wins`: `Int64`
+* `WS MVP`: `Int64`
+* `LCS MVP`: `Int64`
 * `ASG MVP`: `Int64`
 * `HR Derby Champ`: `Int64`
 * `Platinum Glove`: `Int64`
@@ -817,8 +851,8 @@ Descriptive information about the DataFrames produced by brlib
 * `ROY`: `Int64`
 * `ROY Finish`: `Int64`
     * Team totals contain the number of vote getters on the team
-* `LCS MVP`: `Int64`
 * `WS MVP`: `Int64`
+* `LCS MVP`: `Int64`
 * `Team Gold Glove`: `Int64`
     * Only available as team totals
 * `Pennant`: `Int64`

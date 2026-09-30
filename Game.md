@@ -29,6 +29,11 @@ with a `page` argument. If neither of these arguments is given, an exception is 
     Whether to standardize the venue name such that venues are identified by one name. If no
     value is passed, the value of `options.update_venue_names` is used.
 
+* `validate_ids`: `bool` or `None`, default `None`
+
+    Whether to validate the `game_id` input, if applicable. If no value is passed, the value of
+    `options.validate_ids` is used.
+
 ## Attributes
 
 * `id`: `str`

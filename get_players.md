@@ -22,6 +22,11 @@ a progress bar will appear in the terminal. You can change this behavior with
     limit](https://www.sports-reference.com/429.html) being exceeded, the list is returned
     as-is.
 
+* `validate_ids`: `bool` or `None`, default `None`
+
+    Whether to validate the player ids in `player_list`. If no value is passed, the value of
+    `options.validate_ids` is used.
+
 ## Returns
 
 `list[Player]`

@@ -32,6 +32,7 @@
 
         * [binghbi01](https://www.baseball-reference.com/players/b/binghbi01.shtml)
 
+
 * Some ballpark names are used to refer to multiple distinct ballparks. Below are all known cases:
 
     * Franchises that occupied ballparks with the name "Union Grounds":
@@ -52,6 +53,7 @@
 
         * [CLE](https://www.baseball-reference.com/teams/CLE/attend.shtml) (1916-1920)
         * [TOL](https://www.baseball-reference.com/teams/TOL/attend.shtml) (Part of 1884)
+
 
 * Some players are excluded from search bar suggestions, and therefore also from the output of the
   `all_players` function. Below are all known cases (all of whom were 1930 Louisville Black Caps):

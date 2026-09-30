@@ -19,6 +19,11 @@ with a `page` argument. If neither of these arguments is given, an exception is 
     empty by default (may require an additional request). If no value is passed, the value of
     `options.add_no_hitters` is used.
 
+* `validate_ids`: `bool` or `None`, default `None`
+
+    Whether to validate the `player_id` input, if applicable. If no value is passed, the value
+    of `options.validate_ids` is used.
+
 ## Attributes
 
 * `id`: `str`

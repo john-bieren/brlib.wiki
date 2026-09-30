@@ -1,5 +1,5 @@
-A library for collecting baseball statistics from [Baseball
-Reference](https://www.baseball-reference.com).
+A library for collecting baseball statistics from
+[Baseball Reference](https://www.baseball-reference.com).
 
 ## API Reference
 
@@ -67,6 +67,7 @@ larger samples.
 
 ### More Info
 
+* [Changes Coming in v2](https://github.com/john-bieren/brlib/wiki/Changes-Coming-in-v2)
 * [DataFrames Info](https://github.com/john-bieren/brlib/wiki/DataFrames-Info)
 * [Game ID Structure](https://github.com/john-bieren/brlib/wiki/Game-ID-Structure)
 * [Known Baseball Reference Issues](https://github.com/john-bieren/brlib/wiki/Known-Baseball-Reference-Issues)
