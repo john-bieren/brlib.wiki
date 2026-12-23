@@ -305,33 +305,41 @@ Descriptive information about the DataFrames produced by brlib
 * `DP`: `Int64`
 * `TP`: `Int64`
 * `PB`: `Int64`
-* `SB`: `Int64`
-* `CS`: `Int64`
-* `SB as C`: `Int64`
-* `CS as C`: `Int64`
-* `SB as P`: `Int64`
-* `CS as P`: `Int64`
+* `SB (C)`: `Int64`
+    * SB for catchers
+* `CS (C)`: `Int64`
+    * CS for catchers
+* `SB (P)`: `Int64`
+    * SB for pitchers
+* `CS (P)`: `Int64`
+    * CS for pitchers
 * `Pick`: `Int64`
 * `OFA`: `Int64`
     * i.e., Outfield Assists
-* `2B SB`: `Int64`
-* `3B SB`: `Int64`
-* `HP SB`: `Int64`
-* `2B CS`: `Int64`
-* `3B CS`: `Int64`
-* `HP CS`: `Int64`
-* `2B SB as C`: `Int64`
-* `3B SB as C`: `Int64`
-* `HP SB as C`: `Int64`
-* `2B CS as C`: `Int64`
-* `3B CS as C`: `Int64`
-* `HP CS as C`: `Int64`
-* `2B SB as P`: `Int64`
-* `3B SB as P`: `Int64`
-* `HP SB as P`: `Int64`
-* `2B CS as P`: `Int64`
-* `3B CS as P`: `Int64`
-* `HP CS as P`: `Int64`
+* `2B SB (C)`: `Int64`
+    * 2B SB for catchers
+* `3B SB (C)`: `Int64`
+    * 3B SB for catchers
+* `HP SB (C)`: `Int64`
+    * HP SB for catchers
+* `2B CS (C)`: `Int64`
+    * 2B CS for catchers
+* `3B CS (C)`: `Int64`
+    * 3B CS for catchers
+* `HP CS (C)`: `Int64`
+    * HP CS for catchers
+* `2B SB (P)`: `Int64`
+    * 2B SB for pitchers
+* `3B SB (P)`: `Int64`
+    * 3B SB for pitchers
+* `HP SB (P)`: `Int64`
+    * HP SB for pitchers
+* `2B CS (P)`: `Int64`
+    * 2B CS for pitchers
+* `3B CS (P)`: `Int64`
+    * 3B CS for pitchers
+* `HP CS (P)`: `Int64`
+    * HP CS for pitchers
 * `1B Pick`: `Int64`
 * `2B Pick`: `Int64`
 * `3B Pick`: `Int64`

@@ -8,6 +8,13 @@ progress bar will appear in the terminal. You can change this behavior with
 
     A list of team IDs.
 
+* `ignore_errors`: `bool`, default `True`
+
+    Whether to suppress any raised exceptions. If `True`, Teams that raise an exception will be
+    omitted from the returned list. If the exception is caused by the [rate
+    limit](https://www.sports-reference.com/429.html) being exceeded, the list is returned
+    as-is.
+
 * `add_no_hitters`: `bool` or `None`, default `None`
 
     Whether to populate the no-hitter columns in the `Team.pitching` DataFrames, which are empty
@@ -23,13 +30,6 @@ progress bar will appear in the terminal. You can change this behavior with
 
     Whether to standardize venue names such that venues are identified by one name. If no value
     is passed, the value of `options.update_venue_names` is used.
-
-* `ignore_errors`: `bool`, default `True`
-
-    Whether to suppress any raised exceptions. If `True`, teams that raise an exception will be
-    omitted from the returned list. If the exception is caused by the [rate
-    limit](https://www.sports-reference.com/429.html) being exceeded, the list is returned
-    as-is.
 
 * `validate_ids`: `bool` or `None`, default `None`
 

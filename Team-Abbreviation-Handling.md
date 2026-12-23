@@ -46,3 +46,10 @@ However, the rest of the library does not recognize aliases.
 >>> br.Game("NYA201708270").name
 'August 27, 2017, Seattle Mariners vs New York Yankees'
 ```
+
+## All-Star Teams
+
+All-Star teams have abbreviations (`"ALS"` and `"NLS"`) that appear in their team IDs in `Game`
+attributes. These abbreviations are not accepted as valid in any other context, since All-Star teams
+do not have pages to be represented by `Team` objects, and All-Star Games are found through
+`find_asg`, which does not take abbreviations.
